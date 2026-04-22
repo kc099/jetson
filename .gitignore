@@ -1,0 +1,22 @@
+# KiCad local/project-user state
+*.kicad_prl
+*.kicad_prl-bak
+
+# KiCad lock files
+*.lck
+~*.lck
+
+# KiCad/EDA caches and temporary files
+fp-info-cache
+*.tmp
+*.cache
+
+# Backup files created by tools/editors
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-backups/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
