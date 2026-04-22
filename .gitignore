@@ -5,7 +5,7 @@
 # KiCad lock files
 *.lck
 ~*.lck
-
+.claude
 # KiCad/EDA caches and temporary files
 fp-info-cache
 *.tmp

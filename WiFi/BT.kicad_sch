@@ -3,7 +3,13 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "a10bd32c-54b5-4f3a-bbfe-8c7caea73288")
-	(paper "A3")
+	(paper "A4")
+	(title_block
+		(title "JetsonPLC")
+		(date "2026-04-21")
+		(rev "base")
+		(company "Roboworks Automation")
+	)
 	(lib_symbols
 		(symbol "21992304:21992304"
 			(pin_names
@@ -1520,6 +1526,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 74.93) (xy 80.01 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d72ec20-8764-4e64-b2f4-f62d76db4421")
+	)
+	(wire
+		(pts
 			(xy 147.32 110.49) (xy 152.4 110.49)
 		)
 		(stroke
@@ -1550,6 +1566,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 64.77) (xy 80.01 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30b7f679-227e-478c-850f-ca44b998cf1e")
+	)
+	(wire
+		(pts
 			(xy 147.32 82.55) (xy 152.4 82.55)
 		)
 		(stroke
@@ -1577,26 +1603,6 @@
 			(type default)
 		)
 		(uuid "3b7804b7-7075-4b77-93d6-035533f88348")
-	)
-	(wire
-		(pts
-			(xy 121.92 74.93) (xy 116.84 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46609a0a-f91b-4b6b-a912-b0cb4f06e253")
-	)
-	(wire
-		(pts
-			(xy 121.92 67.31) (xy 80.01 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e6eb6a1-93b0-48e4-be7c-80623e59fcd2")
 	)
 	(wire
 		(pts
@@ -1637,26 +1643,6 @@
 			(type default)
 		)
 		(uuid "52a9a400-bce9-4a77-aff9-37a11c057898")
-	)
-	(wire
-		(pts
-			(xy 121.92 54.61) (xy 80.01 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "599e073a-8843-44d0-b46e-67ee80a67cc6")
-	)
-	(wire
-		(pts
-			(xy 121.92 72.39) (xy 80.01 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e914213-499b-4b09-81d5-3290f9151deb")
 	)
 	(wire
 		(pts
@@ -1770,16 +1756,6 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 57.15) (xy 80.01 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90d1fbfc-0ea1-4f27-a4ac-99999fc11fea")
-	)
-	(wire
-		(pts
 			(xy 121.92 133.35) (xy 90.17 133.35)
 		)
 		(stroke
@@ -1820,13 +1796,13 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 64.77) (xy 80.01 64.77)
+			(xy 121.92 67.31) (xy 80.01 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a9e4832d-c589-42a3-a8c2-cb1217203bd3")
+		(uuid "ad394da5-ea48-4178-97fc-7b252c7ec05e")
 	)
 	(wire
 		(pts
@@ -1870,6 +1846,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 57.15) (xy 80.01 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd2cd0c4-909f-4c40-bb86-0f6d39958007")
+	)
+	(wire
+		(pts
 			(xy 121.92 113.03) (xy 78.74 113.03)
 		)
 		(stroke
@@ -1877,6 +1863,16 @@
 			(type default)
 		)
 		(uuid "d7973112-e69a-4c85-947a-510a4e9192fc")
+	)
+	(wire
+		(pts
+			(xy 121.92 59.69) (xy 80.01 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db8df924-e284-45a6-ad2d-94573bd09716")
 	)
 	(wire
 		(pts
@@ -1890,16 +1886,6 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 59.69) (xy 80.01 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8abba40-04ac-4779-a186-1e7208f94e81")
-	)
-	(wire
-		(pts
 			(xy 121.92 107.95) (xy 78.74 107.95)
 		)
 		(stroke
@@ -1910,13 +1896,13 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 69.85) (xy 80.01 69.85)
+			(xy 121.92 80.01) (xy 116.84 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "eaa03e24-86e3-43e4-a105-89dd621e9f7d")
+		(uuid "e9eab531-b651-4bbd-936c-830a3489fc28")
 	)
 	(wire
 		(pts
@@ -1930,6 +1916,26 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 72.39) (xy 80.01 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef7e9dff-797e-4f96-b84b-d0cc948d17b6")
+	)
+	(wire
+		(pts
+			(xy 121.92 62.23) (xy 80.01 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f320abac-4aef-4ae6-ae23-b6df84d5be2b")
+	)
+	(wire
+		(pts
 			(xy 121.92 105.41) (xy 78.74 105.41)
 		)
 		(stroke
@@ -1940,23 +1946,13 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 62.23) (xy 80.01 62.23)
+			(xy 121.92 69.85) (xy 80.01 69.85)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f60ef9ca-2c10-470c-9cd1-c6a2ceb633b4")
-	)
-	(label "SNN_M2_WIFI_M2_WAKE_AP"
-		(at 80.01 69.85 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "06e24163-5878-4ec2-985d-f2b6fcd5f6cf")
+		(uuid "fefb29f5-a34d-45be-9c6e-b5b94ede7831")
 	)
 	(label "VDD_3V3_SYS"
 		(at 152.4 128.27 0)
@@ -1968,15 +1964,25 @@
 		)
 		(uuid "06ff51f0-c13e-44c5-822b-5d5c48871420")
 	)
-	(label "SNN_M2_WIFI_SDIO_CLK"
-		(at 80.01 54.61 0)
+	(label "SNN_M2_WIFI_SDIO_D3"
+		(at 80.01 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "08c39c5a-639e-4e22-a3e4-c3b2d2f44a40")
+		(uuid "070b2575-f447-4d67-84f9-05daef0b1ec6")
+	)
+	(label "SNN_M2_WIFI_SDIO_D1"
+		(at 80.01 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0ed749b9-e1af-449d-84b3-2080f7ce356f")
 	)
 	(label "GND"
 		(at 116.84 97.79 0)
@@ -2018,16 +2024,6 @@
 		)
 		(uuid "14ac35f2-8e05-46be-8759-0ae154d458dc")
 	)
-	(label "SNN_M2_WIFI_M2_EN"
-		(at 80.01 72.39 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1d401759-3cc3-45e3-b4d7-36126a9a6960")
-	)
 	(label "VDD_3V3_SYS"
 		(at 152.4 49.53 0)
 		(effects
@@ -2058,15 +2054,15 @@
 		)
 		(uuid "29c9502f-4664-4f2f-a58b-ba03aa32de2e")
 	)
-	(label "SNN_M2_WIFI_SDIO_CMD"
-		(at 80.01 57.15 0)
+	(label "GND"
+		(at 116.84 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "2c017e93-733b-42c1-ae22-d3107089fb71")
+		(uuid "2e5c0aea-13bd-4f61-a772-6623d1677f36")
 	)
 	(label "GND"
 		(at 116.84 85.09 0)
@@ -2087,16 +2083,6 @@
 			(justify left bottom)
 		)
 		(uuid "3e71a4d6-d1fd-412f-81f6-871e9b0905c1")
-	)
-	(label "SNN_M2_WIFI_SDIO_D2"
-		(at 80.01 64.77 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4d094f18-4a01-4158-a532-68248a9469ed")
 	)
 	(label "UART0_RTS"
 		(at 152.4 82.55 0)
@@ -2158,6 +2144,16 @@
 		)
 		(uuid "5f2d2143-6127-47a2-b9fc-1b4972514f11")
 	)
+	(label "SNN_M2_WIFI_SDIO_D2"
+		(at 80.01 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "62324a46-4b3b-4c27-a8c5-d3e9393edf03")
+	)
 	(label "GND"
 		(at 116.84 102.87 0)
 		(effects
@@ -2178,15 +2174,25 @@
 		)
 		(uuid "6d0a04d2-fb22-4ddc-9650-f43a7a9b5309")
 	)
-	(label "GND"
-		(at 116.84 74.93 0)
+	(label "SNN_M2_WIFI_M2_EN"
+		(at 80.01 74.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "7d7eb131-aad2-4e81-bbc8-e8079aeed931")
+		(uuid "755590e6-1275-491c-8453-ecc0fb2ea4b6")
+	)
+	(label "SNN_M2_WIFI_SDIO_CMD"
+		(at 80.01 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ffa5fd2-db28-4f85-b9ce-dad45266f7de")
 	)
 	(label "UART0_TXD"
 		(at 152.4 77.47 0)
@@ -2238,16 +2244,6 @@
 		)
 		(uuid "884cf0b3-f6db-4059-85b5-753bda34d8fd")
 	)
-	(label "SNN_M2_WIFI_SDIO_D3"
-		(at 80.01 67.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8e3763c7-de69-4877-8273-ca5ada1f8db5")
-	)
 	(label "PCIE_WAKE_N"
 		(at 78.74 118.11 0)
 		(effects
@@ -2288,6 +2284,16 @@
 		)
 		(uuid "9a9a7038-0425-4ceb-9461-1430ba1ca4f1")
 	)
+	(label "SNN_M2_WIFI_SDIO_D0"
+		(at 80.01 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9bd7ee7e-7703-4980-9230-61b0e6a025fd")
+	)
 	(label "GND"
 		(at 116.84 120.65 0)
 		(effects
@@ -2307,16 +2313,6 @@
 			(justify left bottom)
 		)
 		(uuid "a1465b90-9198-41cd-b91d-7f5fcab43ee7")
-	)
-	(label "SNN_M2_WIFI_SDIO_D1"
-		(at 80.01 62.23 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a89c898c-c4b4-4134-b5f4-7e47585651e7")
 	)
 	(label "SNN_M2_E_75"
 		(at 90.17 140.97 0)
@@ -2348,6 +2344,16 @@
 		)
 		(uuid "c0f80d2d-f27c-41f0-bbe3-a9d59c393c9c")
 	)
+	(label "SNN_M2_WIFI_M2_WAKE_AP"
+		(at 80.01 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c35e3689-2e70-411f-876f-92ad4b1c1c92")
+	)
 	(label "PCIE1_RST_N"
 		(at 78.74 115.57 0)
 		(effects
@@ -2378,15 +2384,15 @@
 		)
 		(uuid "de0454d1-070a-452e-9361-72616003d716")
 	)
-	(label "SNN_M2_WIFI_SDIO_D0"
-		(at 80.01 59.69 0)
+	(label "SNN_M2_WIFI_SDIO_CLK"
+		(at 80.01 57.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "f6beba09-17ec-4014-97e4-196a40415bbe")
+		(uuid "ebc2aca2-a473-445e-aef8-798dc9787d52")
 	)
 	(label "I2C2_M2E_SCL"
 		(at 152.4 113.03 0)

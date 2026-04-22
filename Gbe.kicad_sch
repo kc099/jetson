@@ -3,6 +3,12 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "f14549e8-fdb6-406b-ba89-e5b0263e8910")
-	(paper "A3")
+	(paper "A4")
+	(title_block
+		(title "JetsonPLC")
+		(date "2026-04-21")
+		(rev "base")
+		(company "Roboworks Automation")
+	)
 	(lib_symbols)
 )
