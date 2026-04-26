@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "d535e841-9ff6-4274-b5c6-5bfd67f804e9")
-	(paper "A4")
+	(paper "A5")
 	(title_block
 		(title "JetsonPLC")
 		(date "2026-04-21")
@@ -820,7 +820,7 @@
 	)
 	(symbol
 		(lib_id "RF_Module:ESP32-WROOM-32")
-		(at 140.97 116.84 0)
+		(at 69.85 64.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -831,7 +831,7 @@
 		(fields_autoplaced yes)
 		(uuid "1ca15797-6979-41c2-ba4d-81c6d3d2c592")
 		(property "Reference" "U1"
-			(at 143.1133 78.74 0)
+			(at 71.9933 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -842,7 +842,7 @@
 			)
 		)
 		(property "Value" "ESP32-WROOM-32"
-			(at 143.1133 81.28 0)
+			(at 71.9933 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -853,7 +853,7 @@
 			)
 		)
 		(property "Footprint" "RF_Module:ESP32-WROOM-32"
-			(at 140.97 154.94 0)
+			(at 69.85 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -864,7 +864,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf"
-			(at 133.35 115.57 0)
+			(at 62.23 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -875,7 +875,7 @@
 			)
 		)
 		(property "Description" "RF Module, ESP32-D0WDQ6 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, onboard antenna, SMD"
-			(at 140.97 116.84 0)
+			(at 69.85 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
