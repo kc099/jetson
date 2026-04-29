@@ -9789,8 +9789,8 @@
 		)
 	)
 	(sheet
-		(at 251.46 163.83)
-		(size 54.61 41.91)
+		(at 281.94 86.36)
+		(size 33.02 34.29)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -9805,7 +9805,7 @@
 		)
 		(uuid "35b5366d-0f7e-48f3-bb08-bf20d02faee1")
 		(property "Sheetname" "Power"
-			(at 251.46 163.1184 0)
+			(at 281.94 85.6484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9816,53 +9816,7 @@
 			)
 		)
 		(property "Sheetfile" "Power.kicad_sch"
-			(at 251.46 206.3246 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "jetson"
-				(path "/f06aec17-21ac-4fbd-82ce-093c06414fda"
-					(page "7")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 229.87 220.98)
-		(size 52.07 35.56)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "4e2709e9-2315-4ad2-8c27-8899f0cc4a1b")
-		(property "Sheetname" "Gbe"
-			(at 229.87 220.2684 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Gbe.kicad_sch"
-			(at 229.87 257.1246 0)
+			(at 281.94 121.2346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9881,8 +9835,8 @@
 		)
 	)
 	(sheet
-		(at 248.92 107.95)
-		(size 53.34 40.64)
+		(at 245.11 128.27)
+		(size 33.02 35.56)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -9895,9 +9849,9 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "50a79095-d93e-4a73-9d76-b2eb0ca745ac")
-		(property "Sheetname" "USB3.1"
-			(at 248.92 107.2384 0)
+		(uuid "4e2709e9-2315-4ad2-8c27-8899f0cc4a1b")
+		(property "Sheetname" "Gbe"
+			(at 245.11 127.5584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9907,54 +9861,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "USB3.1.kicad_sch"
-			(at 248.92 149.1746 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "jetson"
-				(path "/f06aec17-21ac-4fbd-82ce-093c06414fda"
-					(page "4")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 330.2 160.02)
-		(size 46.99 39.37)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "af1c3f39-2e7c-4fb5-9306-066754df7d01")
-		(property "Sheetname" "HDMI"
-			(at 330.2 159.3084 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "HDMI.kicad_sch"
-			(at 330.2 199.9746 0)
+		(property "Sheetfile" "Gbe.kicad_sch"
+			(at 245.11 164.4146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9973,8 +9881,100 @@
 		)
 	)
 	(sheet
-		(at 322.58 46.99)
-		(size 49.53 43.18)
+		(at 245.11 85.09)
+		(size 33.02 34.29)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "50a79095-d93e-4a73-9d76-b2eb0ca745ac")
+		(property "Sheetname" "USB3.1"
+			(at 245.11 84.3784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "USB3.1.kicad_sch"
+			(at 245.11 119.9646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "jetson"
+				(path "/f06aec17-21ac-4fbd-82ce-093c06414fda"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 320.04 86.36)
+		(size 33.02 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "af1c3f39-2e7c-4fb5-9306-066754df7d01")
+		(property "Sheetname" "HDMI"
+			(at 320.04 85.6484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "HDMI.kicad_sch"
+			(at 320.04 119.9646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "jetson"
+				(path "/f06aec17-21ac-4fbd-82ce-093c06414fda"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 281.94 46.99)
+		(size 33.02 30.48)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -9989,7 +9989,7 @@
 		)
 		(uuid "d215d314-c2e6-442a-9288-1ca5cfd448a3")
 		(property "Sheetname" "NVM2"
-			(at 322.58 46.2784 0)
+			(at 281.94 46.2784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10000,7 +10000,7 @@
 			)
 		)
 		(property "Sheetfile" "NVMe.kicad_sch"
-			(at 322.58 90.7546 0)
+			(at 281.94 78.0546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10020,7 +10020,7 @@
 	)
 	(sheet
 		(at 245.11 46.99)
-		(size 54.61 46.99)
+		(size 33.02 30.48)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -10046,7 +10046,7 @@
 			)
 		)
 		(property "Sheetfile" "esp32wroom.kicad_sch"
-			(at 245.11 94.5646 0)
+			(at 245.11 78.0546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10059,14 +10059,14 @@
 		(instances
 			(project "jetson"
 				(path "/f06aec17-21ac-4fbd-82ce-093c06414fda"
-					(page "8")
+					(page "7")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 323.85 107.95)
-		(size 49.53 40.64)
+		(at 318.77 46.99)
+		(size 33.02 30.48)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -10081,7 +10081,7 @@
 		)
 		(uuid "dd356d0e-99bb-4abf-b7cc-31e98b48bd67")
 		(property "Sheetname" "WiFiBT"
-			(at 323.85 107.2384 0)
+			(at 318.77 46.2784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10092,7 +10092,7 @@
 			)
 		)
 		(property "Sheetfile" "WiFi/BT.kicad_sch"
-			(at 323.85 149.1746 0)
+			(at 318.77 78.0546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

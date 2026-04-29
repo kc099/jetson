@@ -645,7 +645,7 @@
         "uuid": "f06aec17-21ac-4fbd-82ce-093c06414fda"
       }
     ],
-    "used_designators": "IC1-3,R1-35,Y1,C1-36,Q1-4,U1-7,J1-5",
+    "used_designators": "IC1-3,R1-35,Y1,C1-36,Q1-4,U1-8,J1-6",
     "variants": []
   },
   "sheets": [
@@ -662,10 +662,6 @@
       "WiFiBT"
     ],
     [
-      "50a79095-d93e-4a73-9d76-b2eb0ca745ac",
-      "USB3.1"
-    ],
-    [
       "af1c3f39-2e7c-4fb5-9306-066754df7d01",
       "HDMI"
     ],
@@ -680,6 +676,10 @@
     [
       "dca82410-ddf0-48e0-bf7a-33ce32f01fa5",
       "esp32wroom"
+    ],
+    [
+      "50a79095-d93e-4a73-9d76-b2eb0ca745ac",
+      "USB3.1"
     ]
   ],
   "text_variables": {},
