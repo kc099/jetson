@@ -50,7 +50,23 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "border_display_style": 2,
+          "border_hatch_pitch": 0.5,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
+          "fill_mode": 0,
+          "hatch_gap": 1.5,
+          "hatch_orientation": 0.0,
+          "hatch_smoothing_level": 0,
+          "hatch_smoothing_value": 0.1,
+          "hatch_thickness": 1.0,
+          "min_clearance": 0.5,
+          "min_island_area": 10.0,
+          "min_thickness": 0.25,
+          "pad_connection": 1,
+          "remove_islands": 0,
+          "thermal_relief_gap": 0.5,
+          "thermal_relief_spoke_width": 0.5
         }
       },
       "diff_pair_dimensions": [],
@@ -156,6 +172,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -167,6 +184,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -178,6 +196,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -224,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "base"
+      "sch_revision": "0.3"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -454,6 +473,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -501,8 +521,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -645,7 +665,7 @@
         "uuid": "f06aec17-21ac-4fbd-82ce-093c06414fda"
       }
     ],
-    "used_designators": "IC1-3,R1-35,Y1,C1-36,Q1-4,U1-8,J1-6",
+    "used_designators": "C1-36,IC1-3,J1-6,Q1-4,R1-35,U1-8,Y1",
     "variants": []
   },
   "sheets": [
@@ -654,32 +674,44 @@
       "Root"
     ],
     [
-      "d215d314-c2e6-442a-9288-1ca5cfd448a3",
-      "NVM2"
-    ],
-    [
-      "dd356d0e-99bb-4abf-b7cc-31e98b48bd67",
-      "WiFiBT"
-    ],
-    [
-      "af1c3f39-2e7c-4fb5-9306-066754df7d01",
-      "HDMI"
-    ],
-    [
-      "4e2709e9-2315-4ad2-8c27-8899f0cc4a1b",
-      "Gbe"
+      "b10cd1a6-0000-4000-8000-000000000002",
+      "BlockDiagram"
     ],
     [
       "35b5366d-0f7e-48f3-bb08-bf20d02faee1",
       "Power"
     ],
     [
-      "dca82410-ddf0-48e0-bf7a-33ce32f01fa5",
-      "esp32wroom"
+      "584a1e54-f130-458f-afd9-869ab771f3ea",
+      "System"
     ],
     [
       "50a79095-d93e-4a73-9d76-b2eb0ca745ac",
-      "USB3.1"
+      "USB"
+    ],
+    [
+      "af1c3f39-2e7c-4fb5-9306-066754df7d01",
+      "HDMI"
+    ],
+    [
+      "d215d314-c2e6-442a-9288-1ca5cfd448a3",
+      "NVMe"
+    ],
+    [
+      "4e2709e9-2315-4ad2-8c27-8899f0cc4a1b",
+      "LAN1_GbE"
+    ],
+    [
+      "3afba7d3-de7f-4d52-9e65-26de669a158a",
+      "LAN2_I210"
+    ],
+    [
+      "dca82410-ddf0-48e0-bf7a-33ce32f01fa5",
+      "ESP32"
+    ],
+    [
+      "3b411e88-b035-41dd-9a59-cfe83d7ed88e",
+      "IndustrialIO"
     ]
   ],
   "text_variables": {},

@@ -1,0 +1,1963 @@
+{
+ "LM74700": [],
+ "TPS25982": [],
+ "TPS566231": [],
+ "SN74LV1T34": [
+  {
+   "site": "Evelta",
+   "title": "74LV1T34GWH - 8mA 1  Buffer/Driver/Transceiver IC TSSOP-5 [SKU 156-74LV1T34GWH]",
+   "url": "https://evelta.com/74lv1t34gwh-8ma-1-buffer-driver-transceiver-ic-tssop-5/",
+   "price": "₹28.00",
+   "stock": "20 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "SN74LV1T34DBVR - Buffer 1 8mA Logic Level Shifter IC 5-SOT-23 [SKU 035-SN74LV1T34DBVR]",
+   "url": "https://evelta.com/sn74lv1t34dbvr-buffer-1-8ma-logic-level-shifter-ic-5-sot-23/",
+   "price": "₹15.10",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "SN74LV1T34DCKR - Single Power Supply Buffer Logic IC  5-SC70 [SKU 035-SN74LV1T34DCKR]",
+   "url": "https://evelta.com/sn74lv1t34dckr-single-power-supply-buffer-logic-ic-5-sc70/",
+   "price": "₹13.90",
+   "stock": "out of stock",
+   "ok": false
+  }
+ ],
+ "AP2112K-3.3": [
+  {
+   "site": "Sharvi",
+   "title": "AP2112K-1.8TRG1 – 1.8V 600mA LDO Voltage Regulator – SOT-25-5 Package",
+   "url": "https://sharvielectronics.com/product/ap2112k-1-8trg1-1-8v-600ma-ldo-voltage-regulator-sot-25-5-package/",
+   "price": "36.46",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Quartz",
+   "title": "AP2112K 3.3 Diodes Inc LDO Linear Voltage Regulator IC - SOT-23-5 Package",
+   "url": "https://quartzcomponents.com/products/ap2112k-3-3-diodes-ldo-linear-voltage-regulator-ic-sot-23-5-package",
+   "price": "16.00",
+   "stock": "out of stock",
+   "ok": false
+  }
+ ],
+ "AP2127K-1.8": [
+  {
+   "site": "Evelta",
+   "title": "AP2127K-3.3TRG1 - Linear Voltage Regulator Fixed Output 6V 300mA IC SOT-23-5 [SKU 010-AP2127K-3.3TRG1]",
+   "url": "https://evelta.com/ap2127k-3-3trg1-linear-voltage-regulator-fixed-output-6v-300ma-ic-sot-23-5/",
+   "price": "₹26.00",
+   "stock": "130 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "AP2127K-ADJTRG1 - Linear Voltage Regulator Adjustable 300mA IC SOT-23-5 [SKU 010-AP2127K-ADJTRG1]",
+   "url": "https://evelta.com/ap2127k-adjtrg1linear-voltage-regulator-adjustable-300ma-ic-sot-23-5/",
+   "price": "₹15.33",
+   "stock": "out of stock",
+   "ok": false
+  }
+ ],
+ "74LVC2G14": [],
+ "74LVC1G175": [],
+ "CSD17573Q5B": [],
+ "SN74LVC1T45": [
+  {
+   "site": "Evelta",
+   "title": "SN74LVC1T45DBVR - Voltage Level Translator Bidirectional 420Mbps SOT-23-6 [SKU 035-SN74LVC1T45DBVR]",
+   "url": "https://evelta.com/sn74lvc1t45dbvr-voltage-level-translator-bidirectional-420mbps-sot-23-6/",
+   "price": "₹15.00",
+   "stock": "out of stock",
+   "ok": false
+  }
+ ],
+ "74LVC1G07": [
+  {
+   "site": "Evelta",
+   "title": "74LVC1G07SE-7 - Single Buffer with Open Drain Output IC SOT-3-553 [SKU 010-74LVC1G07SE-7]",
+   "url": "https://evelta.com/74lvc1g07se-7-single-buffer-with-open-drain-output-ic-sot-3-553/",
+   "price": "₹6.07",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "74LVC1G07GW,125 - Open-Drain Output Buffer 1Bit 1 IC TSSOP-5 [SKU 156-74LVC1G07GW125]",
+   "url": "https://evelta.com/74lvc1g07gw-125-open-drain-output-buffer-1bit-1-ic-tssop-5/",
+   "price": "₹9.45",
+   "stock": "100 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "SN74LVC1G07DBVR - Single Buffer With Open-Drain Outputs Logic IC SOT-23-5 [SKU 035-SN74LVC1G07DBVR]",
+   "url": "https://evelta.com/sn74lvc1g07dbvr-single-buffer-with-open-drain-outputs-logic-ic-sot-23-5/",
+   "price": "₹7.31",
+   "stock": "out of stock",
+   "ok": false
+  }
+ ],
+ "74LVC2G06": [],
+ "DMG2302U": [
+  {
+   "site": "Evelta",
+   "title": "DMG2302UK-7 - MOSFET N-Channel 20V 2.8A SOT-23-3 [SKU 010-DMG2302UK-7]",
+   "url": "https://evelta.com/dmg2302uk-7-mosfet-n-channel-20v-2-8a-sot-23-3/",
+   "price": "₹7.52",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "DMG2302U-7 - MOSFET N-Channel  20V 4.2A  SOT-23-3 [SKU 010-DMG2302U-7]",
+   "url": "https://evelta.com/dmg2302u-7-mosfet-n-channel-20v-4-2a-sot-23-3/",
+   "price": "₹8.18",
+   "stock": "33 in stock",
+   "ok": true
+  }
+ ],
+ "IRLML2060": [],
+ "RB521S30": [
+  {
+   "site": "Evelta",
+   "title": "RB521S30T1G - Schottky Barrier Rectifier Diode 30V 200mA SOD-523-2 [SKU 042-RB521S30T1G]",
+   "url": "https://evelta.com/rb521s30t1g-schottky-barrier-rectifier-diode-30v-200ma-sod-523-2/",
+   "price": "₹5.05",
+   "stock": "55 in stock",
+   "ok": true
+  }
+ ],
+ "SMBJ5.0A": [
+  {
+   "site": "Evelta",
+   "title": "SMBJ5.0A - TVS Diode 600W 9.2VC Uni-Directional Surface Mount SMB-2 [SKU 118-SMBJ5.0A]",
+   "url": "https://evelta.com/smbj5-0a-tvs-diode-600w-9-2vc-uni-directional-surface-mount-smb-2/",
+   "price": "₹12.81",
+   "stock": "2897 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "SMBJ5.0A - 5V 600W ESD Suppressor TVS Diode 2Pin SMB DO-214AA [SKU 273-SMBJ5.0A]",
+   "url": "https://evelta.com/smbj5-0a-5v-600w-esd-suppressor-tvs-diode-2pin-smb-do-214aa/",
+   "price": "₹4.10",
+   "stock": "Only 137 in stock",
+   "ok": true
+  }
+ ],
+ "SMBJ33A": [
+  {
+   "site": "Evelta",
+   "title": "SMBJ33A - TVS Diode ESD Protection 600W 33V Uni-Directional DO-214AA [SKU 118-SMBJ33A]",
+   "url": "https://evelta.com/smbj33a-tvs-diode-esd-protection-600w-33v-uni-directional-do-214aa/",
+   "price": "₹12.60",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "SMBJ33A - 33V 600W ESD Suppressor TVS Diode 2Pin SMB DO-214AA [SKU 273-SMBJ33A]",
+   "url": "https://evelta.com/smbj33a-33v-600w-esd-suppressor-tvs-diode-2pin-smb-do-214aa/",
+   "price": "₹4.48",
+   "stock": "out of stock",
+   "ok": false
+  }
+ ],
+ "SS54": [
+  {
+   "site": "Evelta",
+   "title": "Schottky Diode 5A  SMA - SS54 [SKU 273-SS54]",
+   "url": "https://evelta.com/schottky-diode-5a-sma-ss54/",
+   "price": "₹6.23",
+   "stock": "586 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "Schottky Diode 5A  SMBF - SS54BF [SKU 273-SS54BF]",
+   "url": "https://evelta.com/schottky-diode-5a-smbf-ss54bf/",
+   "price": "₹7.88",
+   "stock": "4847 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "Schottky Diode 5A  SMB - SS54B [SKU 273-SS54B]",
+   "url": "https://evelta.com/schottky-diode-5a-smb-ss54b/",
+   "price": "₹7.49",
+   "stock": "2173 in stock",
+   "ok": true
+  }
+ ],
+ "SS16": [
+  {
+   "site": "Evelta",
+   "title": "SS16-E3/61T - Rectifier Diode, Schottky, Surface-Mount 60V 1A SMA-2 [SKU 037-SS16-E3-61T]",
+   "url": "https://evelta.com/ss16-e3-61t-rectifier-diode-schottky-surface-mount-60v-1a-sma-2/",
+   "price": "₹10.21",
+   "stock": "53 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "SS16 SMA - 60V 1A Schottky Rectifier Diode 2Pin DO-214AC [SKU 273-SS16]",
+   "url": "https://evelta.com/ss16-sma-60v-1a-schottky-rectifier-diode-2pin-do-214ac/",
+   "price": "₹3.28",
+   "stock": "1958 in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "SS16 SMA 60V 1A Schottky Diode – DO-214AC Package",
+   "url": "https://sharvielectronics.com/product/ss16-sma-60v-1a-schottky-diode-do-214ac-package/",
+   "price": "6.75",
+   "stock": "in stock",
+   "ok": true
+  }
+ ],
+ "XAL6030": [],
+ "TPS2069C": [],
+ "TPS2065C": [],
+ "TPD4EUSB30": [
+  {
+   "site": "Evelta",
+   "title": "TPD4EUSB30DQAR - TVS Diode 4Cha Unidirectional 5.5VWM 8VC USON-10 [SKU 035-TPD4EUSB30DQAR]",
+   "url": "https://evelta.com/tpd4eusb30dqar-tvs-diode-4cha-unidirectional-5-5vwm-8vc-uson-10/",
+   "price": "₹55.23",
+   "stock": "out of stock",
+   "ok": false
+  }
+ ],
+ "TPD2EUSB30": [],
+ "FSUSB42": [],
+ "USB2514B": [
+  {
+   "site": "Evelta",
+   "title": "USB2514BI-AEZG-TR - USB 2.0 Hi-Speed Hub Controller Interface IC 36-QFN [SKU 024-USB2514BI-AEZG-TR]",
+   "url": "https://evelta.com/usb2514bi-aezg-tr-usb-2-0-hi-speed-hub-controller-interface-ic-36-qfn/",
+   "price": "₹208.93",
+   "stock": "20 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "USB2514B-I/M2 - USB Hub Controller Interface IC SQFN-36 [SKU 024-USB2514B-I-M2]",
+   "url": "https://evelta.com/usb2514b-i-m2-usb-hub-controller-interface-ic-sqfn-36/",
+   "price": "₹217.15",
+   "stock": "10 in stock",
+   "ok": true
+  }
+ ],
+ "USB2512B": [],
+ "BLM18PG121": [
+  {
+   "site": "Evelta",
+   "title": "120 Ohm 2A 25% 0603 Multilayer Chip Ferrite Bead - BLM18PG121SN1D [SKU 108-BLM18PG121SN1D]",
+   "url": "https://evelta.com/120-ohm-2a-25-0603-multilayer-chip-ferrite-bead-blm18pg121sn1d/",
+   "price": "₹2.20",
+   "stock": "out of stock",
+   "ok": false
+  }
+ ],
+ "TPD4E05U06": [
+  {
+   "site": "Evelta",
+   "title": "TPD4E05U06DQAR - 12kV ESD Protection Diode for USB, HDMI Interface USON-10 [SKU 035-TPD4E05U06DQAR]",
+   "url": "https://evelta.com/tpd4e05u06dqar-12kv-esd-protection-diode-for-usb-hdmi-interface-uson-10/",
+   "price": "₹12.00",
+   "stock": "10 in stock",
+   "ok": true
+  }
+ ],
+ "PCA9306": [
+  {
+   "site": "Evelta",
+   "title": "PCA9306DCTR - Dual Bidirectional 400kHz Voltage-Level Translator SM-8 [SKU 035-PCA9306DCTR]",
+   "url": "https://evelta.com/pca9306dctr-dual-bidirectional-400khz-voltage-level-translator-sm-8/",
+   "price": "₹30.10",
+   "stock": "10 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "SparkFun PCA9306 Bidirectional Voltage Level Translator Breakout [SKU 057-BOB-15439]",
+   "url": "https://evelta.com/sparkfun-pca9306-bidirectional-voltage-level-translator-breakout/",
+   "price": "₹567.53",
+   "stock": "5 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "7Semi Bidirectional Voltage Level Translator Breakout PCA9306 I2C [SKU 004-BO-10111]",
+   "url": "https://evelta.com/7semi-bidirectional-voltage-level-translator-breakout-pca9306-i2c/",
+   "price": "₹69.00",
+   "stock": "218 in stock",
+   "ok": true
+  },
+  {
+   "site": "Robocraze",
+   "title": "SmartElex PCA9306 Logic Level Translator Breakout Module",
+   "url": "https://robocraze.com/products/smartelex-pca9306-logic-level-translator-breakout-module",
+   "price": "89.00",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Robocraze",
+   "title": "7Semi PCA9306 I2C Bidirectional Voltage Level Translator Breakout Board",
+   "url": "https://robocraze.com/products/7semi-pca9306-i2c-bidirectional-voltage-level-translator-breakout-board",
+   "price": "77.00",
+   "stock": "in stock",
+   "ok": true
+  }
+ ],
+ "I210": [],
+ "WGI210IT": [],
+ "LAN7430": [],
+ "RTL8111H": [],
+ "ESP32-WROOM-32E-N4": [
+  {
+   "site": "Evelta",
+   "title": "ESP32-WROOM-32E Wi-Fi BLE Module 4MB PCB Antenna [SKU 136-ESP32-WROOM-32E-N4]",
+   "url": "https://evelta.com/esp32-wroom-32e-wi-fi-ble-module-4mb-pcb-antenna/",
+   "price": "₹259.00",
+   "stock": "567 in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "ESP32-WROOM-32E-N4 – 4MB WiFi+BT+BLE MCU Module",
+   "url": "https://sharvielectronics.com/product/esp32-wroom-32e-n4-4mb-wifibtble-mcu-module/",
+   "price": "335.00",
+   "stock": "in stock",
+   "ok": true
+  }
+ ],
+ "ISO1212": [],
+ "ISO1211": [],
+ "TLP291-4": [
+  {
+   "site": "Evelta",
+   "title": "TLP291(V4GBTP,SE - Photocoupler Phototransistor Output DC input 4-Pin SO [SKU 081-TLP291(V4GBTP,SE]",
+   "url": "https://evelta.com/tlp291-v4gbtp-se-photocoupler-phototransistor-output-dc-input-4-pin-so/",
+   "price": "₹9.00",
+   "stock": "out of stock",
+   "ok": false
+  },
+  {
+   "site": "Sharvi",
+   "title": "TLP291-4 Toshiba Transistor Output Optocoupler – SOIC-16 Package",
+   "url": "https://sharvielectronics.com/product/tlp291-4-toshiba-transistor-output-optocoupler-soic-16-package/",
+   "price": "95.48",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Quartz",
+   "title": "TLP291-4 Transistor Output Optocoupler IC (Toshiba) - SOIC-16 SMD Package",
+   "url": "https://quartzcomponents.com/products/tlp291-4-transistor-output-optocoupler-ic-smd-package",
+   "price": "60.00",
+   "stock": "in stock",
+   "ok": true
+  }
+ ],
+ "2309413-1": [],
+ "SODIMM": [
+  {
+   "site": "Evelta",
+   "title": "Radxa NX5 RK3588S SODIMM Compute Module",
+   "url": "https://evelta.com/radxa-nx5-rk3588s-sodimm-compute-module/",
+   "price": "₹20,407.14",
+   "stock": "8 in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "1473005-4 – Semi-Hard Tray Assy For DDR Sodimm Socket 200P TE Connectivity- 0.6mm Pitch",
+   "url": "https://sharvielectronics.com/product/1473005-4-semi-hard-tray-assy-for-ddr-sodimm-socket-200p-te-connectivity-0-6mm-pitch/",
+   "price": "1,016.33",
+   "stock": "in stock",
+   "ok": true
+  }
+ ],
+ "48405-0003": [],
+ "105017-0001": [],
+ "UJ2-ADH": [],
+ "208658-1001": [],
+ "2199230": [],
+ "M.2 connector": [
+  {
+   "site": "Evelta",
+   "title": "Amass AM-1015E-M 2 Pin T-plug Connector with Rear Cover - Male [SKU 515-AM-1015E-M]",
+   "url": "https://evelta.com/amass-am-1015e-m-2-pin-t-plug-connector-with-rear-cover-male/",
+   "price": "₹22.00",
+   "stock": "26 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "Amass LCB40-F LCB40PB-M 2Pin 4mm Connector Male Female",
+   "url": "https://evelta.com/amass-lcb40-f-lcb40pb-m-2pin-4mm-connector-male-female/",
+   "price": "₹79.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "Amass XT60-F XT60-M 2Pin Connector Plug Male Female",
+   "url": "https://evelta.com/amass-xt60-f-xt60-m-2pin-connector-plug-male-female/",
+   "price": "₹29.00",
+   "stock": "1559 in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "Pi5 Connector Adapter (C) PCIe To M.2 Multifunctional Adapter Compatible With Raspberry Pi 5 Two Power Supply Methods Supports Dual 4K Outputs -Waveshare",
+   "url": "https://sharvielectronics.com/product/pi5-connector-adapter-c-pcie-to-m-2-multifunctional-adapter-compatible-with-raspberry-pi-5-two-power-supply-methods-supports-dual-4k-outputs-waveshare/",
+   "price": "1,166.77",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "Geekworm X1001 PCIe To M.2 Key-M NVMe SSD PIP TOP For Raspberry Pi 5",
+   "url": "https://sharvielectronics.com/product/geekworm-x1001-pcie-to-m-2-key-m-nvme-ssd-pip-top-for-raspberry-pi-5/",
+   "price": "1,152.88",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "M.2 NGFF SATA To 5-Ch SATA3 Expander, JMB575 Control Chip",
+   "url": "https://sharvielectronics.com/product/m-2-ngff-sata-to-5-ch-sata3-expander-jmb575-control-chip/",
+   "price": "1,444.44",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Robocraze",
+   "title": "Male to Female Jumper Wires (20cm) (20pcs)",
+   "url": "https://robocraze.com/products/f2m-jumper-wires-20cm-20pcs",
+   "price": "28.00",
+   "stock": "in stock",
+   "ok": true
+  }
+ ],
+ "JK0654219NL": [],
+ "53398": [],
+ "1757242": [],
+ "1844252": [],
+ "1844278": [],
+ "TL3342": [],
+ "ABM8-24": [],
+ "ABM8-25": [],
+ "24MHz crystal": [
+  {
+   "site": "Evelta",
+   "title": "YSX321SL 24MHZ 12PF 10PPM 4pins SMD/SMT Metal Surface Quartz Crystal [SKU 087-XL2OI-111-24M]",
+   "url": "https://evelta.com/ysx321sl-24mhz-12pf-10ppm-4pins-smd-smt-metal-surface-quartz-crystal/",
+   "price": "₹21.00",
+   "stock": "110 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "YSX321SL 24MHZ 10PF 10PPM 4pins SMD/SMT Metal Surface Quartz Crystal [SKU 087-XL2MI-111-24M]",
+   "url": "https://evelta.com/ysx321sl-24mhz-10pf-10ppm-4pins-smd-smt-metal-surface-quartz-crystal/",
+   "price": "₹21.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "YSX531SL 24MHZ 20PF 10PPM 4Pad SMD/SMT Crystal [SKU 087-X503224MSB4SI]",
+   "url": "https://evelta.com/ysx531sl-24mhz-20pf-10ppm-4pad-smd-smt-crystal/",
+   "price": "₹29.40",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "YSX211SL 24MHZ 10PF 20PPM 4Pad SMD/SMT Crystal [SKU 087-XL7MI-111-24M]",
+   "url": "https://evelta.com/ysx211sl-24mhz-10pf-20ppm-4pad-smd-smt-crystal/",
+   "price": "₹25.00",
+   "stock": "72 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "YSX211SL 24MHZ 8PF 20PPM 4Pad SMD/SMT Crystal [SKU 087-X201624MKD4SI]",
+   "url": "https://evelta.com/ysx211sl-24mhz-8pf-20ppm-4pad-smd-smt-crystal/",
+   "price": "₹21.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "YSX221SL 24MHZ 20PF 20PPM 4Pad SMD/SMT Crystal [SKU 087-X252024MSD4SC]",
+   "url": "https://evelta.com/ysx221sl-24mhz-20pf-20ppm-4pad-smd-smt-crystal/",
+   "price": "₹34.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "YSX530GA 24MHZ 20PF 10PPM 2Pad SMD/SMT Crystal [SKU 087-X503224MSB2GI]",
+   "url": "https://evelta.com/ysx530ga-24mhz-20pf-10ppm-2pad-smd-smt-crystal/",
+   "price": "₹30.45",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "HC-49US 24MHZ 20PF 20PPM 2Pin DIP Through-Hole Crystal [SKU 087-X49SD24MSD2SC]",
+   "url": "https://evelta.com/hc-49us-24mhz-20pf-20ppm-2pin-dip-through-hole-crystal/",
+   "price": "₹10.92",
+   "stock": "67 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "HC-49SMD 24MHZ 20PF 20PPM 2Pad SMD/SMT Quartz Crystal [SKU 087-X49SM24MSD2SC]",
+   "url": "https://evelta.com/hc-49smd-24mhz-20pf-20ppm-2pad-smd-smt-quartz-crystal/",
+   "price": "₹12.60",
+   "stock": "95 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "HC-49US 24MHZ 16PF 20PPM 2Pin DIP Through-Hole Crystal [SKU 087-X49SD24MQD2SC]",
+   "url": "https://evelta.com/hc-49us-24mhz-16pf-20ppm-2pin-dip-through-hole-crystal/",
+   "price": "₹9.50",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "YSX321SL 24MHZ 20PF 10PPM 4pins SMD/SMT Metal Surface Quartz Crystal [SKU 087-XL2SI-111-24M]",
+   "url": "https://evelta.com/ysx321sl-24mhz-20pf-10ppm-4pins-smd-smt-metal-surface-quartz-crystal/",
+   "price": "₹16.80",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "YSX321SL 24MHZ 18PF 10PPM 4pins SMD/SMT Metal Surface Quartz Crystal [SKU 087-X322524MRB4SI]",
+   "url": "https://evelta.com/ysx321sl-24mhz-18pf-10ppm-4pins-smd-smt-metal-surface-quartz-crystal/",
+   "price": "₹21.00",
+   "stock": "129 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "YSX321SL 24MHZ 8PF 10PPM 4pins SMD/SMT Metal Surface Quartz Crystal [SKU 087-XL2KI-111-24M]",
+   "url": "https://evelta.com/ysx321sl-24mhz-8pf-10ppm-4pins-smd-smt-metal-surface-quartz-crystal/",
+   "price": "₹16.80",
+   "stock": "163 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "MS51FB9AE - 8bit 8051 Microcontroller 16Kb Flash 1Kb SRAM 24MHz 20Pin TSSOP [SKU 115-MS51FB9AE]",
+   "url": "https://evelta.com/8bit-8051-microcontroller-20pin-tssop/",
+   "price": "₹25.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "N79E8132AS16 - 8bit 8051 Microcontroller 4Kb Flash 512B SRAM 24MHz 16Pin SOP [SKU 115-N79E8132AS16]",
+   "url": "https://evelta.com/8bit-8051-mcu-4kb-flash-sop/",
+   "price": "₹65.00",
+   "stock": "14 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "MS51XB9AE - 8bit 8051 Microcontroller 16Kb Flash 1K SRAM 24MHz 20Pin QFN [SKU 115-MS51XB9AE]",
+   "url": "https://evelta.com/8bit-8051-microcontroller-20pin-qfn/",
+   "price": "₹37.00",
+   "stock": "2 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "MS51EC0AE - 8bit 8051 Microcontroller 32Kb Flash 2Kb SRAM 24MHz 28Pin TSSOP [SKU 115-MS51EC0AE]",
+   "url": "https://evelta.com/8bit-8051-microcontroller-32kb-tssop/",
+   "price": "₹98.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "MC33272ADR2G - Dual 650nA 10V/us 24MHz 1mV SOP-8 Operational Amplifier - onsemi [SKU 042-MC33272ADR2G]",
+   "url": "https://evelta.com/mc33272adr2g-dual-650na-10v-us-24mhz-1mv-sop-8-operational-amplifier-onsemi/",
+   "price": "₹36.90",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "STM8S208S6T6C - 5.5V 8-bit 32Kb Flash 24MHz EEPROM STM8 Microcontroller 44-Pin LQFP [SKU 033-STM8S208S6T6C]",
+   "url": "https://evelta.com/stm8s208s6t6c-5-5v-8-bit-32kb-flash-24mhz-eeprom-stm8-microcontroller-44-pin-lqfp/",
+   "price": "₹180.60",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Sharvi",
+   "title": "24MHz 20pF Half-Size Crystal Oscillator FOX240F-20 – HC-49/U Package",
+   "url": "https://sharvielectronics.com/product/24mhz-20pf-half-size-crystal-oscillator-fox240f-20-hc-49-u-package/",
+   "price": "43.35",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "HC-49US 24Mhz 20pf 20ppm Crystal – X49SD24MSD2SC",
+   "url": "https://sharvielectronics.com/product/hc-49us-24mhz-20pf-20ppm-crystal-x49sd24msd2sc/",
+   "price": "9.45",
+   "stock": "in stock",
+   "ok": true
+  }
+ ],
+ "25MHz crystal": [
+  {
+   "site": "Evelta",
+   "title": "YSX321SL 25MHZ 16PF 10PPM 4pins SMD/SMT Metal Surface Quartz Crystal [SKU 087-XL2QI-111-25M]",
+   "url": "https://evelta.com/ysx321sl-25mhz-16pf-10ppm-4pins-smd-smt-metal-surface-quartz-crystal/",
+   "price": "₹21.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "HC-49US 25MHZ 16PF 20PPM 2Pin DIP Through-Hole Crystal [SKU 087-H1OQC-SUG-25M]",
+   "url": "https://evelta.com/hc-49us-25mhz-16pf-20ppm-2pin-dip-through-hole-crystal/",
+   "price": "₹10.50",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "YSX321SL 25MHZ 12PF 10PPM 4pins SMD/SMT Metal Surface Quartz Crystal [SKU 087-XL2OI-111-25M]",
+   "url": "https://evelta.com/ysx321sl-25mhz-12pf-10ppm-4pins-smd-smt-metal-surface-quartz-crystal/",
+   "price": "₹21.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "YSX321SL 25MHZ 10PF 10PPM 4pins SMD/SMT Metal Surface Quartz Crystal [SKU 087-XL2MI-111-25M]",
+   "url": "https://evelta.com/ysx321sl-25mhz-10pf-10ppm-4pins-smd-smt-metal-surface-quartz-crystal/",
+   "price": "₹21.00",
+   "stock": "245 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "YSX531SL 25MHZ 20PF 10PPM 4Pad SMD/SMT Crystal [SKU 087-X503225MSB4SI]",
+   "url": "https://evelta.com/ysx531sl-25mhz-20pf-10ppm-4pad-smd-smt-crystal/",
+   "price": "₹36.75",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "YSX221SL 25MHZ 12PF 20PPM 4Pad SMD/SMT Crystal [SKU 087-X252025MOD4SI]",
+   "url": "https://evelta.com/ysx221sl-25mhz-12pf-20ppm-4pad-smd-smt-crystal/",
+   "price": "₹33.60",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "YSX530GA 25MHZ 20PF 10PPM 2Pad SMD/SMT Crystal [SKU 087-X503225MSB2GI]",
+   "url": "https://evelta.com/ysx530ga-25mhz-20pf-10ppm-2pad-smd-smt-crystal/",
+   "price": "₹30.45",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "HC-49SMD 25MHZ 20PF 20PPM 2Pad SMD/SMT Quartz Crystal [SKU 087-X49SM25MSD2SC]",
+   "url": "https://evelta.com/hc-49smd-25mhz-20pf-20ppm-2pad-smd-smt-quartz-crystal/",
+   "price": "₹12.60",
+   "stock": "Only 43 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "HC-49US 25MHZ 18PF 20PPM 2Pin DIP Through-Hole Crystal [SKU 087-X49SD25MRD2SC]",
+   "url": "https://evelta.com/hc-49us-25mhz-18pf-20ppm-2pin-dip-through-hole-crystal/",
+   "price": "₹9.50",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "YSX321SL 25MHZ 20PF 10PPM 4pins SMD/SMT Metal Surface Quartz Crystal [SKU 087-X322525MSB4SI]",
+   "url": "https://evelta.com/ysx321sl-25mhz-20pf-10ppm-4pins-smd-smt-metal-surface-quartz-crystal/",
+   "price": "₹16.80",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "HC-49SMD 25MHZ 16PF 20PPM 2Pad SMD/SMT Quartz Crystal [SKU 087-X49SM25MQD2SI]",
+   "url": "https://evelta.com/hc-49smd-25mhz-16pf-20ppm-2pad-smd-smt-quartz-crystal/",
+   "price": "₹12.60",
+   "stock": "162 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "HC-49US 25MHZ 12PF 20PPM 2Pin DIP Through-Hole Crystal [SKU 087-X49SD25MOD2SC]",
+   "url": "https://evelta.com/hc-49us-25mhz-12pf-20ppm-2pin-dip-through-hole-crystal/",
+   "price": "₹9.50",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "YSX321SL 25MHZ 18PF 10PPM 4pins SMD/SMT Metal Surface Quartz Crystal [SKU 087-XL2RI-111-25M]",
+   "url": "https://evelta.com/ysx321sl-25mhz-18pf-10ppm-4pins-smd-smt-metal-surface-quartz-crystal/",
+   "price": "₹16.80",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "N76E885AT20 - 8bit 8051 Microcontroller 18Kb Flash 512B SRAM 25MHz 20Pin TSSOP [SKU 115-N76E885AT20]",
+   "url": "https://evelta.com/8bit-8051-microcontroller-tssop-20/",
+   "price": "₹95.00",
+   "stock": "11 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "TPS62400DRCR - 2.25MHz Dual 600mA/1000mA Step-Down Converter IC VSON-10 [SKU 035-TPS62400DRCR]",
+   "url": "https://evelta.com/tps62400drcr-2-25mhz-dual-600ma-1000ma-step-down-converter-ic-vson-10/",
+   "price": "₹78.14",
+   "stock": "10 in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "HC49/U 25MHz Surface Mount Crystal Oscillator (25MHz Crystal)",
+   "url": "https://sharvielectronics.com/product/hc49-u-25mhz-surface-mount-crystal-oscillator-25mhz-crystal/",
+   "price": "11.50",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "HC-49US 25Mhz 20pf 20ppm Crystal – X49SD25MSD2SC",
+   "url": "https://sharvielectronics.com/product/hc-49us-25mhz-20pf-20ppm-crystal-x49sd25msd2sc/",
+   "price": "8.88",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "XG1SI-111-25M – 25 MHz Crystal 20pF Capacitance ±20ppm Tolerance YSX530GA – SMD Package",
+   "url": "https://sharvielectronics.com/product/xg1si-111-25m-25-mhz-crystal-20pf-capacitance-%c2%b120ppm-tolerance-ysx530ga-smd-package/",
+   "price": "24.77",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "ThinkRobotics",
+   "title": "Si5351 I2C 25MHZ Controller Clock Generator",
+   "url": "https://thinkrobotics.com/products/si5351-i2c-25mhz-controller-clock-generator",
+   "price": "439.99",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "ThinkRobotics",
+   "title": "12.5 Mhz crystal Oscillator (Pack of 2)",
+   "url": "https://thinkrobotics.com/products/12-5-mhz-crystal-oscillator-pack-of-2",
+   "price": "29.50",
+   "stock": "out of stock",
+   "ok": false
+  }
+ ],
+ "LTST-C191": [],
+ "0603 LED": [
+  {
+   "site": "Evelta",
+   "title": "White Led - SMD (0603 package) [SKU 083-WE-LED-0603]",
+   "url": "https://evelta.com/white-led-smd-0603-package/",
+   "price": "₹2.84",
+   "stock": "75 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "Red Led - SMD (0603 package) [SKU 083-RD-LED-0603]",
+   "url": "https://evelta.com/red-led-smd-0603-package/",
+   "price": "₹1.84",
+   "stock": "3786 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "Blue Led - SMD (0603 package) [SKU 083-BE-LED-0603]",
+   "url": "https://evelta.com/blue-led-smd-0603-package/",
+   "price": "₹1.66",
+   "stock": "5589 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "Yellow Led - SMD (0603 package) [SKU 083-YW-LED-0603]",
+   "url": "https://evelta.com/yellow-led-smd-0603-package/",
+   "price": "₹2.84",
+   "stock": "8955 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "Green Led - SMD (0603 package) [SKU 083-GN-LED-0603]",
+   "url": "https://evelta.com/green-led-smd-0603-package/",
+   "price": "₹1.66",
+   "stock": "3840 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "0.33uF 16V 5% X7R 0603 MLCC Multilayer Ceramic Capacitors - CC0603JRX7R7BB334 [SKU 039-CC0603JRX7R7BB334]",
+   "url": "https://evelta.com/0-33uf-16v-5-x7r-0603-mlcc-multilayer-ceramic-capacitors-cc0603jrx7r7bb334/",
+   "price": "₹9.00",
+   "stock": "35 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "1uF 10V 10% X7R 0603 MLCC Multilayer Ceramic Capacitors - CC0603KRX7R6BB105 [SKU 039-CC0603KRX7R6BB105]",
+   "url": "https://evelta.com/1uf-10v-10-x7r-0603-mlcc-multilayer-ceramic-capacitors-cc0603krx7r6bb105/",
+   "price": "₹6.00",
+   "stock": "995 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "100pF 50V 10% X7R 0603 MLCC Multilayer Ceramic Capacitor - CC0603KRX7R9BB101 [SKU 039-CC0603KRX7R9BB101]",
+   "url": "https://evelta.com/100pf-50v-10-x7r-0603-mlcc-multilayer-ceramic-capacitor-cc0603krx7r9bb101/",
+   "price": "₹3.42",
+   "stock": "3442 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "1uF 16V 10% X7R 0603 MLCC Multilayer Ceramic Capacitors - CC0603KRX7R7BB105 [SKU 039-CC0603KRX7R7BB105]",
+   "url": "https://evelta.com/1uf-16v-10-x7r-0603-mlcc-multilayer-ceramic-capacitors-cc0603krx7r7bb105/",
+   "price": "₹6.00",
+   "stock": "424 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "820pF 50V 10% X7R 0603 MLCC Multilayer Ceramic Capacitor - CC0603KRX7R9BB821 [SKU 039-CC0603KRX7R9BB821]",
+   "url": "https://evelta.com/820pf-50v-10-x7r-0603-mlcc-multilayer-ceramic-capacitor-cc0603krx7r9bb821/",
+   "price": "₹3.00",
+   "stock": "995 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "0.01uF 50V 5% X7R 0603 MLCC Multilayer Ceramic Capacitor - CC0603JRX7R9BB103 [SKU 039-CC0603JRX7R9BB103]",
+   "url": "https://evelta.com/0-01uf-50v-5-x7r-0603-mlcc-multilayer-ceramic-capacitor-cc0603jrx7r9bb103/",
+   "price": "₹3.00",
+   "stock": "354 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "470nF 50V 10% X7R 0603 MLCC Multilayer Ceramic Capacitors - CC0603KRX7R9BB474 [SKU 039-CC0603KRX7R9BB474]",
+   "url": "https://evelta.com/470nf-50v-10-x7r-0603-mlcc-multilayer-ceramic-capacitors-cc0603krx7r9bb474/",
+   "price": "₹1.90",
+   "stock": "3012 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "330pF 50V 10% X7R 0603 MLCC Multilayer Ceramic Capacitor - CC0603KRX7R9BB331 [SKU 039-CC0603KRX7R9BB331]",
+   "url": "https://evelta.com/330pf-50v-10-x7r-0603-mlcc-multilayer-ceramic-capacitor-cc0603krx7r9bb331/",
+   "price": "₹2.00",
+   "stock": "761 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "100pF 50V 5% X7R 0603 MLCC Multilayer Ceramic Capacitors - CC0603JRX7R9BB101 [SKU 039-CC0603JRX7R9BB101]",
+   "url": "https://evelta.com/100pf-50v-5-x7r-0603-mlcc-multilayer-ceramic-capacitors-cc0603jrx7r9bb101/",
+   "price": "₹3.00",
+   "stock": "380 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "0.022uF 50V 10%  X7R 0603  MLCC Multilayer Ceramic Capacitors - CC0603KRX7R9BB223 [SKU 039-CC0603KRX7R9BB223]",
+   "url": "https://evelta.com/0-022uf-50v-10-x7r-0603-mlcc-multilayer-ceramic-capacitors-cc0603krx7r9bb223/",
+   "price": "₹4.56",
+   "stock": "710 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "0.033uF 50V 10% X7R 0603  MLCC Multilayer Ceramic Capacitors - CC0603KRX7R9BB333 [SKU 039-CC0603KRX7R9BB333]",
+   "url": "https://evelta.com/0-033uf-50v-10-x7r-0603-mlcc-multilayer-ceramic-capacitors-cc0603krx7r9bb333/",
+   "price": "₹3.00",
+   "stock": "825 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "0.027uF 50V 10% X7R 0603 MLCC Multilayer Ceramic Capacitors - CC0603KRX7R9BB273 [SKU 039-CC0603KRX7R9BB273]",
+   "url": "https://evelta.com/0-027uf-50v-10-x7r-0603-mlcc-multilayer-ceramic-capacitors-cc0603krx7r9bb273/",
+   "price": "₹3.00",
+   "stock": "1000 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "470pF 50V 10% X7R 0603 MLCC Multilayer Ceramic Capacitors - CC0603KRX7R9BB471 [SKU 039-CC0603KRX7R9BB471]",
+   "url": "https://evelta.com/470pf-50v-10-x7r-0603-mlcc-multilayer-ceramic-capacitors-cc0603krx7r9bb471/",
+   "price": "₹3.98",
+   "stock": "656 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "0.047uF 50V 10% X7R 0603 MLCC Multilayer Ceramic Capacitor - CC0603KRX7R9BB473 [SKU 039-CC0603KRX7R9BB473]",
+   "url": "https://evelta.com/0-047uf-50v-10-x7r-0603-mlcc-multilayer-ceramic-capacitor-cc0603krx7r9bb473/",
+   "price": "₹3.00",
+   "stock": "949 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "39NF 50V 10% X7R 0603 MLCC Multilayer Ceramic Capacitor - CC0603KRX7R9BB393 [SKU 039-CC0603KRX7R9BB393]",
+   "url": "https://evelta.com/39nf-50v-10-x7r-0603-mlcc-multilayer-ceramic-capacitor-cc0603krx7r9bb393/",
+   "price": "₹2.00",
+   "stock": "4000 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "1000pF 50V 1% C0G 0603 MLCC Multilayer Ceramic Capacitor - CC0603FRNPO9BN102 [SKU 039-CC0603FRNPO9BN102]",
+   "url": "https://evelta.com/1000pf-50v-1-c0g-0603-mlcc-multilayer-ceramic-capacitor-cc0603frnpo9bn102/",
+   "price": "₹6.00",
+   "stock": "220 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "0.33uF 25V 10% X7R 0603 MLCC Multilayer Ceramic Capacitor - CC0603KRX7R8BB334 [SKU 039-CC0603KRX7R8BB334]",
+   "url": "https://evelta.com/0-33uf-25v-10-x7r-0603-mlcc-multilayer-ceramic-capacitor-cc0603krx7r8bb334/",
+   "price": "₹4.00",
+   "stock": "465 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "0.047uF 100V 10% X7R 0603 MLCC Multilayer Ceramic Capacitor - CC0603KRX7R0BB473 [SKU 039-CC0603KRX7R0BB473]",
+   "url": "https://evelta.com/0-047uf-100v-10-x7r-0603-mlcc-multilayer-ceramic-capacitor-cc0603krx7r0bb473/",
+   "price": "₹4.00",
+   "stock": "950 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "2.7pF 50V 0.25pF C0G 0603 MLCC Multilayer Ceramic Capacitors - CC0603CRNPO9BN2R7 [SKU 039-CC0603CRNPO9BN2R7]",
+   "url": "https://evelta.com/2-7pf-50v-0-25pf-c0g-0603-mlcc-multilayer-ceramic-capacitors-cc0603crnpo9bn2r7/",
+   "price": "₹3.00",
+   "stock": "976 in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "HQ27-2101UWC – White SMD LED Right Angle Side View -0603 Package",
+   "url": "https://sharvielectronics.com/product/hq27-2101uwc-white-smd-led-right-angle-side-view-0603-package/",
+   "price": "1.89",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "HQ27-2101UBGC – Dark Green SMD LED Right Angle Side View -0603 Package",
+   "url": "https://sharvielectronics.com/product/hq27-2101ubgc-dark-green-smd-led-right-angle-side-view-0603-package/",
+   "price": "1.89",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "HQ27-2101UYC – Yellow SMD LED Right Angle Side View -0603 Package",
+   "url": "https://sharvielectronics.com/product/hq27-2101uyc-yellow-smd-led-right-angle-side-view-0603-package/",
+   "price": "1.89",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "HQ27-2101UYOC – Orange SMD LED Right Angle Side View -0603 Package",
+   "url": "https://sharvielectronics.com/product/hq27-2101uyoc-orange-smd-led-right-angle-side-view-0603-package/",
+   "price": "1.89",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "Green SMD LED 19-21SYGC/S530-E2/TR8 – 0603 Package",
+   "url": "https://sharvielectronics.com/product/green-smd-led-19-21sygc-s530-e2-tr8-0603-package/",
+   "price": "2.39",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "Yellow LED – 0603 SMD Package- 19-21UYC/S530-A3/TR8",
+   "url": "https://sharvielectronics.com/product/yellow-led-0603-smd-package-19-21uyc-s530-a3-tr8/",
+   "price": "1.41",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "White LED – 0603 SMD Package- 19-21/W1D-ANPHY/3T",
+   "url": "https://sharvielectronics.com/product/white-led-0603-smd-package-19-21-w1d-anphy-3t/",
+   "price": "3.30",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "Blue SMD LED 19-21/BHC-AN1P2/3T- 0603 Package",
+   "url": "https://sharvielectronics.com/product/blue-smd-led-19-21-bhc-an1p2-3t-0603-package/",
+   "price": "3.32",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "27uF 50V Ceramic Capacitor With ±10% Tolerance – 0603 Package",
+   "url": "https://sharvielectronics.com/product/27uf-50v-ceramic-capacitor-with-%c2%b110-tolerance-0603-package/",
+   "price": "4.85",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "2.2nF/2200pF 100V ±10% Tolerance Capacitor CC0603JRNPO0BN222 – 0603 Package",
+   "url": "https://sharvielectronics.com/product/2-2nf-2200pf-100v-%c2%b110-tolerance-capacitor-cc0603jrnpo0bn222-0603-package/",
+   "price": "2.15",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "470nF/0.47uF 100V ±10% Tolerance Capacitor CC0603KRX7R0BB474 – 0603 Package",
+   "url": "https://sharvielectronics.com/product/470nf-0-47uf-100v-%c2%b110-tolerance-capacitor-cc0603krx7r0bb474-0603-package/",
+   "price": "2.15",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "22pF 50V ±10% Tolerance Capacitor CC0603KRNPO9BB220 – 0603 SMD Package",
+   "url": "https://sharvielectronics.com/product/22pf-50v-%c2%b110-tolerance-capacitor-cc0603krnpo9bb220-0603-smd-package/",
+   "price": "0.74",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "10nF/0.01uF 16V ±10% Tolerance Capacitor 0603B103K160CT – 0603 Package",
+   "url": "https://sharvielectronics.com/product/10nf-0-01uf-16v-%c2%b110-tolerance-capacitor-0603b103k160ct-0603-package/",
+   "price": "3.85",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "82nF/0.082uF 50V Capacitor – 0603 Package",
+   "url": "https://sharvielectronics.com/product/82nf-0-082uf-50v-capacitor-pack-of-10-smd-0603/",
+   "price": "1.85",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "68nF/0.068uF 50V Capacitor ±10% Tolerance 0603B683K500CT – 0603 Package",
+   "url": "https://sharvielectronics.com/product/68nf-0-068uf-50v-capacitor-%c2%b110-tolerance-0603b683k500ct-0603-package/",
+   "price": "1.85",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "56pF/0.012nF 50V Capacitor 5% Tolerance 0603N560J500CT – 0603 Package",
+   "url": "https://sharvielectronics.com/product/56pf-0-012nf-50v-capacitor-5-tolerance-0603n560j500ct-0603-package/",
+   "price": "1.85",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Quartz",
+   "title": "Blue LED - SMD (0603 Package) - Pack of 50",
+   "url": "https://quartzcomponents.com/products/blue-led-smd-0603-package-pack-of-50",
+   "price": "20.00",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Quartz",
+   "title": "Red LED - SMD (0603 Package) - Pack of 50",
+   "url": "https://quartzcomponents.com/products/red-led-smd-0603-package-pack-of-50",
+   "price": "20.00",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Quartz",
+   "title": "Yellow LED - SMD (0603 Package) - Pack of 50",
+   "url": "https://quartzcomponents.com/products/yellow-led-smd-0603-package-pack-of-50",
+   "price": "23.00",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Quartz",
+   "title": "Orange LED - SMD (0603 Package) - Pack of 50",
+   "url": "https://quartzcomponents.com/products/orange-led-smd-0603-package-pack-of-50",
+   "price": "23.00",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Quartz",
+   "title": "Green LED - SMD (0603 Package) - Pack of 50",
+   "url": "https://quartzcomponents.com/products/green-led-smd-0603-package-pack-of-50",
+   "price": "24.00",
+   "stock": "in stock",
+   "ok": true
+  }
+ ],
+ "Pin header": [
+  {
+   "site": "Evelta",
+   "title": "8-Pin 2.0mm Pitch Side Entry SMT Male Header Connector for DWIN HMI Display [SKU 353-8PIN_2.0SHSFM]",
+   "url": "https://evelta.com/8-pin-2-0mm-pitch-side-entry-smt-male-header-connector-for-dwin-hmi-display/",
+   "price": "₹15.00",
+   "stock": "75 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "JST PH Series 2Pin 2mm Pitch Side Entry Shrouded Header Wire-to-Board Male Connector [SKU 310-S2B-PH-SM4-TB-LF-SN]",
+   "url": "https://evelta.com/jst-ph-series-2pin-2mm-pitch-side-entry-shrouded-header-wire-to-board-male-connector/",
+   "price": "₹24.00",
+   "stock": "1864 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "7Semi ISP Plug-in Adapter Board - 2.54mm 3x2 6-Pin Male Header [SKU 004-PR-10116]",
+   "url": "https://evelta.com/7semi-isp-plug-in-adapter-board-2-54mm-3x2-6-pin-male-header/",
+   "price": "₹42.00",
+   "stock": "2 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "M5Stack M5Stamp Pico Mate with Pin Headers [SKU 558-K051]",
+   "url": "https://evelta.com/m5stack-m5stamp-pico-mate-with-pin-headers/",
+   "price": "₹635.07",
+   "stock": "10 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "1x40 Pin 2.54mm Pitch Male Berg Strip Straight Single Row Header Connector [SKU 083-BS-M-1X40-254-S]",
+   "url": "https://evelta.com/berg-strip-i-type-male-1x40-2-54-mm-0-1-inch-pitch/",
+   "price": "₹4.74",
+   "stock": "1113 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "4 Position 3.81mm Terminal Block  PCB Header - MC 1,5/ 4-G-3,81 [SKU 317-1803293]",
+   "url": "https://evelta.com/4-position-3-81mm-terminal-block-pcb-header-mc-1-5-4-g-3-81/",
+   "price": "₹24.00",
+   "stock": "158 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "2x40 Pin 2.54mm Pitch Male Berg Strip Straight Double Row Header Connector [SKU 083-BS-M-2X40-254-S]",
+   "url": "https://evelta.com/berg-strip-i-type-male-2x40-2-54-mm-0-1-inch-pitch/",
+   "price": "₹7.90",
+   "stock": "666 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "2x23 Pin 2.54mm Pitch Male Square Pin Straight Header Connector - X6521WV-2x23H-C30D60 [SKU 345-X6521WV-2x23H-C30D60]",
+   "url": "https://evelta.com/2x23-pin-2-54mm-pitch-male-square-pin/",
+   "price": "₹86.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "2x1 Pin 2.54mm Pitch Male Square Pin Straight Header Connector  - X6521WV-2x01H-C30D60 [SKU 345-X6521WV-2x01H-C30D60]",
+   "url": "https://evelta.com/2x1-pin-2-54mm-pitch-male-square-pin/",
+   "price": "₹3.40",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "2x17 Pin 2.54mm Pitch Male Square Pin Straight Header Connector - X6521WV-2x17H-C30D60 [SKU 345-X6521WV-2x17H-C30D60]",
+   "url": "https://evelta.com/2x17-pin-2-54mm-pitch-male-square-pin/",
+   "price": "₹64.00",
+   "stock": "10 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "1x8 Pin 2.54mm Pitch Male Square Pin Straight Header Connector - X6511WV-08H-C30D60 [SKU 345-X6511WV-08H-C30D60]",
+   "url": "https://evelta.com/1x8-pin-2-54mm-pitch-male-square-pin/",
+   "price": "₹19.11",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "2x5 Pin 2.54mm Pitch Male Square Pin Straight Header Connector - X6521WV-2x05H-C30D60 [SKU 345-X6521WV-2x05H-C30D60]",
+   "url": "https://evelta.com/2x5-pin-2-54mm-pitch-male-square-pin-1/",
+   "price": "₹14.00",
+   "stock": "9 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "1x40 Pin 2.54mm Pitch Male Berg Strip Right Angle Single Row Header Connector [SKU 083-BS-M-1X40-254-L]",
+   "url": "https://evelta.com/berg-strip-l-type-male-1x40-2-54-mm-0-1-inch-pitch/",
+   "price": "₹9.50",
+   "stock": "168 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "1x16 Pin 2.54mm Pitch Male Straight Brass Pins Header Connector - X6511WV-16H-C30D60 [SKU 345-X6511WV-16H-C30D60]",
+   "url": "https://evelta.com/1x16-pin-2-54mm-pitch-male-straight-brass-pins/",
+   "price": "₹30.48",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "2x2 Pin 2.54mm Pitch Male Square Pin Straight Header Connector - X6521WV-2x02H-C30D60 [SKU 345-X6521WV-2x02H-C30D60]",
+   "url": "https://evelta.com/2x2-pin-2-54mm-pitch-male-square-pin/",
+   "price": "₹7.30",
+   "stock": "995 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "1x14 Pin 2.54mm Pitch Male Square Pin Straight Header Connector - X6511WV-14H-C30D60 [SKU 345-X6511WV-14H-C30D60]",
+   "url": "https://evelta.com/1x14-pin-2-54mm-pitch-male-square-pin/",
+   "price": "₹26.00",
+   "stock": "38 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "2x20 Pin 2.54mm Pitch Male Square Pin Straight Header Connector - X6521WV-2x20H-C30D60 [SKU 345-X6521WV-2x20H-C30D60]",
+   "url": "https://evelta.com/2x20-pin-2-54mm-pitch-male-square-pin/",
+   "price": "₹75.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "2x18 Pin 2.54mm Pitch Male Square Pin Straight Header Connector - X6521WV-2x18H-C30D60 [SKU 345-X6521WV-2x18H-C30D60]",
+   "url": "https://evelta.com/2x18-pin-2-54mm-pitch-male-square-pin/",
+   "price": "₹67.00",
+   "stock": "29 in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "15×1 15Pin Female Berg Strip Break Away Header Straight -2.54mm Pitch",
+   "url": "https://sharvielectronics.com/product/15x1-15pin-female-berg-strip-break-away-header-straight-2-54mm-pitch/",
+   "price": "16.86",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "3 Pin JST-XH Single Side Female Polarized Header With 100mm Wire -2.54mm Pitch",
+   "url": "https://sharvielectronics.com/product/3-pin-jst-xh-single-side-female-polarized-header-with-100mm-wire-2-54mm-pitch/",
+   "price": "7.25",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "32×1 Pin Male Berg Header Straight 10mm Height- 2.54mm Pitch",
+   "url": "https://sharvielectronics.com/product/32x1-pin-male-berg-header-straight-10mm-height-2-54mm-pitch/",
+   "price": "5.55",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "10 Pin JST-XH Double Side Female Polarized Header Wire 2.54mm Pitch – Cable Length 30cm",
+   "url": "https://sharvielectronics.com/product/10-pin-jst-xh-double-side-female-polarized-header-wire-2-54mm-pitch-cable-length-30cm/",
+   "price": "49.63",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "40×2 -80Pin Female Berg Strip Header SMD -2.54mm Pitch",
+   "url": "https://sharvielectronics.com/product/40x2-80pin-female-berg-strip-header-smd-2-54mm-pitch/",
+   "price": "66.75",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "40 Pin IDC Male Header Straight PCB Mount With Lock – 2.54mm Pitch",
+   "url": "https://sharvielectronics.com/product/40-pin-idc-male-header-straight-pcb-mount-with-lock-2-54mm-pitch/",
+   "price": "33.80",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "13×1 -13Pin Male Square Straight Header Connector 11mm Height – 2.54mm Pitch",
+   "url": "https://sharvielectronics.com/product/13x1-13pin-male-square-straight-header-connector-11mm-height-2-54mm-pitch/",
+   "price": "4.95",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "2X3 6Pin Female Berg Strip Break Away Header Straight – 2.54mm Pitch",
+   "url": "https://sharvielectronics.com/product/2x3-6pin-female-berg-strip-break-away-header-straight-2-54mm-pitch/",
+   "price": "6.42",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "60 Pin IDC Male Header Straight PCB Mount With Lock – 2.54mm Pitch",
+   "url": "https://sharvielectronics.com/product/60-pin-idc-male-header-straight-pcb-mount-with-lock-2-54mm-pitch/",
+   "price": "36.80",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "7×1 – 7Pin Male Right Angle Berg Header Connector 6mm – 2.54mm Pitch",
+   "url": "https://sharvielectronics.com/product/7x1-7pin-male-right-angle-berg-header-connector-6mm-2-54mm-pitch/",
+   "price": "5.18",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "6×1 – 6Pin Male Square Straight Header Connector 11mm Height – 2.54mm Pitch",
+   "url": "https://sharvielectronics.com/product/6x1-6pin-male-square-straight-header-connector-11mm-height-2-54mm-pitch/",
+   "price": "1.95",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "40×1 – 40Pin Male Berg Header Right Angle With Golden Flash Coated 11mm Height – 2.54mm Pitch",
+   "url": "https://sharvielectronics.com/product/40x1-40pin-male-berg-header-right-angle-with-golden-flash-coated-11mm-height-2-54mm-pitch/",
+   "price": "14.75",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "5×1 – 5Pin Male Square Straight Header Connector 11mm Height – 2.54mm Pitch",
+   "url": "https://sharvielectronics.com/product/5x1-5pin-male-square-straight-header-connector-11mm-height-2-54mm-pitch/",
+   "price": "1.95",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "16×1 – 16Pin Male Right Angle Berg Header Connector 6mm – 2.54mm Pitch",
+   "url": "https://sharvielectronics.com/product/16x1-16pin-male-right-angle-berg-header-connector-6mm-2-54mm-pitch/",
+   "price": "9.98",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "12×1 – 12Pin Male Right Angle Berg Header Connector 6mm – 2.54mm Pitch",
+   "url": "https://sharvielectronics.com/product/12x1-12pin-male-right-angle-berg-header-connector-6mm-2-54mm-pitch/",
+   "price": "9.88",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "8×1 – 8Pin Male Right Angle Berg Header Connector 6mm – 2.54mm Pitch",
+   "url": "https://sharvielectronics.com/product/8x1-8pin-male-right-angle-berg-header-connector-6mm-2-54mm-pitch/",
+   "price": "7.88",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Quartz",
+   "title": "3-Pin Polarized Header Relimate Wire Connector (2.54mm pitch - 2510 series)",
+   "url": "https://quartzcomponents.com/products/3pin-polarized-header-wire-relimate-connector",
+   "price": "9.00",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Quartz",
+   "title": "4-Pin Polarized Header Relimate Wire Connector (2.54mm pitch - 2510 series)",
+   "url": "https://quartzcomponents.com/products/4pin-polarized-header-wire-relimate-connector",
+   "price": "11.00",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Quartz",
+   "title": "40 Pin Straight Male Header Pins - Berg Strips",
+   "url": "https://quartzcomponents.com/products/40-pin-break-away-headers-straight-male-headers",
+   "price": "7.00",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Quartz",
+   "title": "Male Header Pins (90 Degree) - Berg Strips",
+   "url": "https://quartzcomponents.com/products/male-90-degree-pin-header-connector",
+   "price": "8.00",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Quartz",
+   "title": "2-Pin Polarized Header Relimate Wire Connector (2.54mm pitch - 2510 series)",
+   "url": "https://quartzcomponents.com/products/2pin-polarized-header-wire-relimate-connector",
+   "price": "9.00",
+   "stock": "out of stock",
+   "ok": false
+  },
+  {
+   "site": "Robocraze",
+   "title": "40x1 Pin 2.54mm Single Row Straight Male Pin Header Strip (Pack of 50)",
+   "url": "https://robocraze.com/products/40x1-pin-2-54mm-single-row-straight-male-pin-header-strip-pack-of-50",
+   "price": "232.00",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Robocraze",
+   "title": "Dupont Connector 2.54mm Pitch Dupont Cable Jumper Wire Pin Header Housing Assorted Kit",
+   "url": "https://robocraze.com/products/dupont-jumper-connector-shell-2-54mm-pitch-housing-assorted-kit",
+   "price": "361.00",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "ThinkRobotics",
+   "title": "Single Row 2.54 mm Pitch break-away Header (40 Pin)",
+   "url": "https://thinkrobotics.com/products/single-row-2-54-mm-pitch-header-40-pin",
+   "price": "11.99",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "ThinkRobotics",
+   "title": "2.54mm Double Row Header (Pack of 5)",
+   "url": "https://thinkrobotics.com/products/2-54mm-double-row-needless-headers-2-pcs",
+   "price": "99.99",
+   "stock": "out of stock",
+   "ok": false
+  }
+ ],
+ "PTC 1812": [
+  {
+   "site": "Evelta",
+   "title": "Resettable Fuse - PTC 15V 0.5A 1812 - SMD1812B050TF [SKU 039-SMD1812B050TF]",
+   "url": "https://evelta.com/resettable-fuse-ptc-15v-0-5a-1812-smd1812b050tf/",
+   "price": "₹8.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "Resettable Fuse - PTC 30V 0.5A 1812 - SMD1812B050TF/30 [SKU 039-SMD1812B050TF/30]",
+   "url": "https://evelta.com/resettable-fuse-ptc-30v-0-5a-1812-smd1812b050tf-30/",
+   "price": "₹7.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "Resettable Fuse - PTC 30V 0.2A 1812 - SMD1812B020TF [SKU 039-SMD1812B020TF]",
+   "url": "https://evelta.com/resettable-fuse-ptc-30v-0-2a-1812-smd1812b020tf/",
+   "price": "₹7.50",
+   "stock": "1014 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "Resettable Fuse - PTC 30V 0.35A 1812 - SMD1812B035TF/30 [SKU 039-SMD1812B035TF/30]",
+   "url": "https://evelta.com/resettable-fuse-ptc-30v-0-35a-1812-smd1812b035tf-30/",
+   "price": "₹8.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "Resettable Fuse - PTC 24V 1.5A 1812 - SMD1812B150TF/24 [SKU 039-SMD1812B150TF/24]",
+   "url": "https://evelta.com/resettable-fuse-ptc-24v-1-5a-1812-smd1812b150tf-24/",
+   "price": "₹13.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "Resettable Fuse - PTC 33V 1.1A SMD 1812 - SMD1812B110TF/33 [SKU 039-SMD1812B110TF/33]",
+   "url": "https://evelta.com/resettable-fuse-ptc-33v-1-1a-smd-1812-smd1812b110tf-33/",
+   "price": "₹12.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "SparkFun XBee Explorer USB FT231X USB-to-Serial Converter [SKU 057-WRL-11812]",
+   "url": "https://evelta.com/sparkfun-xbee-explorer-usb/",
+   "price": "₹3,224.00",
+   "stock": "2 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "Gas Discharge Tube - 2kA 90V SMD 1812 - 4532-091-LF [SKU 039-4532-091-LF]",
+   "url": "https://evelta.com/gas-discharge-tube-4ka-91v-smd-4532-4532-091-lf/",
+   "price": "₹16.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "Gas Discharge Tube - 2kA 230V SMD 1812 - 4532-231-LF [SKU 039-4532-231-LF]",
+   "url": "https://evelta.com/gas-discharge-tube-4ka-231v-smd-4532-4532-231-lf/",
+   "price": "₹26.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "Gas Discharge Tube - 2kA 420V SMD 1812 - 4532-421-LF [SKU 039-4532-421-LF]",
+   "url": "https://evelta.com/gas-discharge-tube-4ka-421v-smd-4532-4532-421-lf/",
+   "price": "₹36.00",
+   "stock": "36 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "Gas Discharge Tube - 2kA 150V SMD 1812 - 4532-151-LF [SKU 039-4532-151-LF]",
+   "url": "https://evelta.com/gas-discharge-tube-4ka-151v-smd-4532-4532-151-lf/",
+   "price": "₹21.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "Gas Discharge Tube - 2kA 500V SMD 1812 - 4532-501-LF [SKU 039-4532-501-LF]",
+   "url": "https://evelta.com/gas-discharge-tube-4ka-501v-smd-4532-4532-501-lf/",
+   "price": "₹25.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "Gas Discharge Tube - 2kA 120V SMD 1812 - 4532-121-LF [SKU 039-4532-121-LF]",
+   "url": "https://evelta.com/gas-discharge-tube-4ka-121v-smd-4532-4532-121-lf/",
+   "price": "₹24.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "Gas Discharge Tube - 2kA 75V SMD 1812 - 4532-075-LF [SKU 039-4532-075-LF]",
+   "url": "https://evelta.com/gas-discharge-tube-4ka-75v-smd-4532-4532-075-lf/",
+   "price": "₹20.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "Gas Discharge Tube - 2kA 470V SMD 1812 - 4532-471-LF [SKU 039-4532-471-LF]",
+   "url": "https://evelta.com/gas-discharge-tube-4ka-471v-smd-4532-4532-471-lf/",
+   "price": "₹24.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "Gas Discharge Tube - 2kA 300V SMD 1812 - 4532-301-LF [SKU 039-4532-301-LF]",
+   "url": "https://evelta.com/gas-discharge-tube-4ka-301v-smd-4532-4532-301-lf/",
+   "price": "₹18.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "Gas Discharge Tube - 2kA 400V SMD 1812 - 4532-401-LF [SKU 039-4532-401-LF]",
+   "url": "https://evelta.com/gas-discharge-tube-4ka-401v-smd-4532-4532-401-lf/",
+   "price": "₹26.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "Gas Discharge Tube -  2kA 0.5pF 400V 2pin 1812 - 4532-401-LF-VC650 [SKU 039-4532-401-LF-VC650]",
+   "url": "https://evelta.com/gas-discharge-tube-2ka-0-5pf-400v-2-1812-4532-401-lf-vc650/",
+   "price": "₹18.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Sharvi",
+   "title": "WT1812-400 – 6V 4A PPTC Resettable Fuse – 1812 Package",
+   "url": "https://sharvielectronics.com/product/wt1812-400-6v-4a-pptc-resettable-fuse-1812-package/",
+   "price": "20.44",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "WT1812-260/16 – 16V 100mA PPTC Resettable Fuse – 1812 Package",
+   "url": "https://sharvielectronics.com/product/wt1812-260-16-16v-100ma-pptc-resettable-fuse-1812-package/",
+   "price": "20.44",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "WT1812-050/30 – 30V 500mA PPTC Resettable Fuse – 1812 Package",
+   "url": "https://sharvielectronics.com/product/wt1812-050-30-30v-500ma-pptc-resettable-fuse-1812-package/",
+   "price": "20.44",
+   "stock": "in stock",
+   "ok": true
+  }
+ ],
+ "Phoenix plug 5.08": [
+  {
+   "site": "Evelta",
+   "title": "3 Position 5.08mm PCB Terminal Block Straight - MKDS 3/ 3-5,08 [SKU 317-1711738]",
+   "url": "https://evelta.com/3-position-5-08mm-pcb-terminal-block-straight-mkds-3-3-5-08/",
+   "price": "₹19.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "2 Position 5.08mm H23 PCB Terminal Block Straight - MKDS 3/ 2-5,08 [SKU 317-1711725]",
+   "url": "https://evelta.com/2-position-5-08mm-h23-pcb-terminal-block-straight-mkds-3-2-5-08/",
+   "price": "₹12.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "3 Position 5.08mm PCB Terminal Block Straight Pastel Green - BC-508X14- 3 GN [SKU 317-5442578]",
+   "url": "https://evelta.com/3-position-5-08mm-pcb-terminal-block-straight-pastel-green-bc-508x14-3-gn/",
+   "price": "₹12.50",
+   "stock": "47 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "2 Position 5.08mm PCB Terminal Block Straight Pastel Green - BC-508X14- 2 GN [SKU 317-5442565]",
+   "url": "https://evelta.com/2-position-5-08mm-pcb-terminal-block-straight-pastel-green-bc-508x14-2-gn/",
+   "price": "₹7.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "2 Position 5.08mm PCB Terminal Block Straight Pastel Green - BC-508X10- 2 GN [SKU 317-5442206]",
+   "url": "https://evelta.com/2-position-5-08mm-pcb-terminal-block-straight-pastel-green-bc-508x10-2-gn/",
+   "price": "₹9.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "3 Position 5.08mm PCB Terminal Block Straight Pastel Green - BC-508X10- 3 GN [SKU 317-5442219]",
+   "url": "https://evelta.com/3-position-5-08mm-pcb-terminal-block-straight-pastel-green-bc-508x10-3-gn/",
+   "price": "₹12.50",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "3 Position 5.08mm PCB Terminal Block Straight Pastel Green - BC-508X18- 3 GN [SKU 317-5441142]",
+   "url": "https://evelta.com/3-position-5-08mm-pcb-terminal-block-straight-pastel-green-bc-508x18-3-gn/",
+   "price": "₹14.95",
+   "stock": "12 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "2 Position 5.08mm H21.5 PCB Terminal Block Straight Pastel Green - BC-508X18- 2 GN [SKU 317-5442918]",
+   "url": "https://evelta.com/2-position-5-08mm-h21-5-pcb-terminal-block-straight-pastel-green-bc-508x18-2-gn/",
+   "price": "₹9.80",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Sharvi",
+   "title": "XY2500FR-5.08-12P – 12 Pin Male Pluggable Screw Terminal Block Connector – 5.08mm Pitch",
+   "url": "https://sharvielectronics.com/product/xy2500fr-5-08-12p-12-pin-male-pluggable-screw-terminal-block-connector-5-08mm-pitch/",
+   "price": "146.47",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "XY2500FR-5.08-10P – 10 Pin Male Pluggable Screw Terminal Block Connector – 5.08mm Pitch",
+   "url": "https://sharvielectronics.com/product/xy2500fr-5-08-10p-10-pin-male-pluggable-screw-terminal-block-connector-5-08mm-pitch/",
+   "price": "129.28",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "XY2500FR-5.08-3P – 3 Pin Male Pluggable Screw Terminal Block Connector – 5.08mm Pitch",
+   "url": "https://sharvielectronics.com/product/xy2500fr-5-08-3p-3-pin-male-pluggable-screw-terminal-block-connector-5-08mm-pitch/",
+   "price": "49.47",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "XY2500FR-5.08-2P – 2 Pin Male Pluggable Screw Terminal Block Connector – 5.08mm Pitch",
+   "url": "https://sharvielectronics.com/product/xy2500fr-5-08-2p-2-pin-male-pluggable-screw-terminal-block-connector-5-08mm-pitch/",
+   "price": "39.47",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "XY2500 FBS 12 Pin Right Angle Terminal Block Female Connector XINYA -5.08mm Pitch",
+   "url": "https://sharvielectronics.com/product/xy2500-fbs-12-pin-right-angle-terminal-block-female-connector-xinya-5-08mm-pitch/",
+   "price": "199.91",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "ZB228- 2Pin Screw Terminal Block With Star Screw – 5.08mm Pitch",
+   "url": "https://sharvielectronics.com/product/zb228-2pin-screw-terminal-block-with-star-screw-5-08mm-pitch/",
+   "price": "6.92",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "XY2500V-C 5.08 – 12 Pin Open Type Straight Terminal Block Male Connector 5.08mm Pitch – XINYA",
+   "url": "https://sharvielectronics.com/product/xy2500v-c-5-08-12-pin-open-type-straight-terminal-block-male-connector-5-08mm-pitch-xinya/",
+   "price": "32.36",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "XY2500R-C-5.08 – 9 Pin Open Type Right Angle Terminal Block Male Connector 5.08mm Pitch – XINYA",
+   "url": "https://sharvielectronics.com/product/xy2500r-c-5-08-9-pin-open-type-right-angle-terminal-block-male-connector-5-08mm-pitch-xinya/",
+   "price": "22.92",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "XY2500R-C-5.08 – 7 Pin Open Type Right Angle Terminal Block Male Connector 5.08mm Pitch – XINYA",
+   "url": "https://sharvielectronics.com/product/xy2500r-c-5-08-7-pin-open-type-right-angle-terminal-block-male-connector-5-08mm-pitch-xinya/",
+   "price": "18.92",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "XY2500R-D-5.08 – 12 Pin Close Type Right Angle Terminal Block Male Connector 5.08mm Pitch – XINYA",
+   "url": "https://sharvielectronics.com/product/xy2500r-d-5-08-12-pin-close-type-right-angle-terminal-block-male-connector-5-08mm-pitch-xinya/",
+   "price": "34.56",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "XY2500R-D-5.08 – 9 Pin Close Type Right Angle Terminal Block Male Connector 5.08mm Pitch – XINYA",
+   "url": "https://sharvielectronics.com/product/xy2500r-d-5-08-9-pin-close-type-right-angle-terminal-block-male-connector-5-08mm-pitch-xinya/",
+   "price": "25.66",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "XY2500R-D-5.08 – 7 Pin Close Type Right Angle Terminal Block Male Connector 5.08mm Pitch – XINYA",
+   "url": "https://sharvielectronics.com/product/xy2500r-d-5-08-7-pin-close-type-right-angle-terminal-block-male-connector-5-08mm-pitch-xinya/",
+   "price": "19.96",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "XY2500R-D-5.08 – 5 Pin Close Type Right Angle Terminal Block Male Connector 5.08mm Pitch – XINYA",
+   "url": "https://sharvielectronics.com/product/xy2500r-d-5-08-5-pin-close-type-right-angle-terminal-block-male-connector-5-08mm-pitch-xinya/",
+   "price": "12.16",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Sharvi",
+   "title": "XY2500R-D-5.08 – 3 Pin Close Type Right Angle Terminal Block Male Connector 5.08mm Pitch – XINYA",
+   "url": "https://sharvielectronics.com/product/xy2500r-d-5-08-3-pin-close-type-right-angle-terminal-block-male-connector-5-08mm-pitch-xinya/",
+   "price": "8.56",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Quartz",
+   "title": "2Pin 5.08mm Pitch Pluggable PCB Mount Male Right Angle Terminal Block Connector",
+   "url": "https://quartzcomponents.com/products/2pin-5-08mm-pitch-pluggable-right-angle-female-terminal-block-connector",
+   "price": "5.00",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Quartz",
+   "title": "2Pin 5.08mm Pitch Pluggable Female Right Angle Terminal Block Connector",
+   "url": "https://quartzcomponents.com/products/terminal-block-2-pin-5-08mm-pluggable-male-straight-pcb-mount",
+   "price": "11.00",
+   "stock": "out of stock",
+   "ok": false
+  }
+ ],
+ "3.5mm pluggable": [
+  {
+   "site": "Evelta",
+   "title": "Audio Cable TRS 3.5mm - 1m [SKU 057-CAB-18983]",
+   "url": "https://evelta.com/audio-cable-trs-3-5mm-1m/",
+   "price": "₹268.00",
+   "stock": "5 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "3.5mm Gold-plated Bullet Male & Female Banana Connector [SKU 447-C-002]",
+   "url": "https://evelta.com/3-5mm-gold-plated-bullet-male-female-banana-connector/",
+   "price": "₹14.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "3.5mm Gold-plated Cross Male & Female Banana Connector [SKU 447-C-157]",
+   "url": "https://evelta.com/3-5mm-gold-plated-cross-male-female-banana-connector/",
+   "price": "₹17.00",
+   "stock": "85 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "3.5mm Male to 4.0mm Female Gold Bullet Banana Connector [SKU 447-C-141]",
+   "url": "https://evelta.com/3-5mm-male-to-4-0mm-female-gold-bullet-banana-connector/",
+   "price": "₹72.00",
+   "stock": "20 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "3.5mm Female to 4.0mm Male Gold Bullet Banana Connector [SKU 447-C-140]",
+   "url": "https://evelta.com/3-5mm-female-to-4-0mm-male-gold-bullet-banana-connector/",
+   "price": "₹58.00",
+   "stock": "Only 1 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "30A 2-4S ESC with 3.5mm Banana Connector [SKU 447-E-064-B21]",
+   "url": "https://evelta.com/readytosky30a-2-4s-esc-with-3-5mm-banana-connector/",
+   "price": "₹550.00",
+   "stock": "75 in stock",
+   "ok": true
+  },
+  {
+   "site": "Evelta",
+   "title": "30A ESC Brushless Speed Controller with Tplug and 3.5mm Banana Connector [SKU 447-E-111-A26]",
+   "url": "https://evelta.com/30a-esc-brushless-speed-controller-with-tplug-and-3-5mm-banana-connector/",
+   "price": "₹446.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "7Semi TRRS 3.5mm Audio Jack Breakout [SKU 004-BO-10112]",
+   "url": "https://evelta.com/evelta-trrs-3-5mm-audio-jack-breakout/",
+   "price": "₹22.00",
+   "stock": "?",
+   "ok": false
+  },
+  {
+   "site": "Evelta",
+   "title": "3.5mm Audio Jack Breakout 5-Pin SparkFun [SKU 057-PRT-10588]",
+   "url": "https://evelta.com/prt-10588-3-5mm-audio-jack-breakout-5-pin-sparkfun/",
+   "price": "₹147.00",
+   "stock": "Only 1 in stock",
+   "ok": true
+  },
+  {
+   "site": "Quartz",
+   "title": "Audio Plug/Jack - 3.5mm Connectors",
+   "url": "https://quartzcomponents.com/products/audio-plug-3-5mm-connectors",
+   "price": "18.00",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Quartz",
+   "title": "2 Pin Push Type Terminal Block Connector - 6A 250V AC (3.5mm × 5mm Pitch)",
+   "url": "https://quartzcomponents.com/products/pft-250-3-5-pcb-terminal-block-connector",
+   "price": "9.00",
+   "stock": "in stock",
+   "ok": true
+  },
+  {
+   "site": "Quartz",
+   "title": "3.5mm Bullet Connector - Male and Female Pair",
+   "url": "https://quartzcomponents.com/products/3-5mm-bullet-connector-male-and-female-pair",
+   "price": "20.00",
+   "stock": "in stock",
+   "ok": true
+  }
+ ]
+}

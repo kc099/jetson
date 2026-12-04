@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1100" viewBox="0 0 1800 1100">
+<defs><style>text{font-family:Helvetica,Arial,sans-serif}.bt{font-weight:bold;fill:#1A1A1A}.bs{font-size:12.5px;fill:#333}.ll{font-size:12.5px;font-weight:bold}</style><marker id="a_pwr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker><marker id="s_pwr" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#C62828"/></marker><marker id="a_pcie" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1F4E9A"/></marker><marker id="s_pcie" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#1F4E9A"/></marker><marker id="a_usb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker><marker id="s_usb" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#2E7D32"/></marker><marker id="a_eth" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#E07B00"/></marker><marker id="s_eth" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#E07B00"/></marker><marker id="a_disp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6A1B9A"/></marker><marker id="s_disp" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#6A1B9A"/></marker><marker id="a_ctl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5D5D5D"/></marker><marker id="s_ctl" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#5D5D5D"/></marker><marker id="a_fld" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8D6E00"/></marker><marker id="s_fld" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#8D6E00"/></marker></defs>
+<rect width="1800" height="1100" fill="white"/>
+<text x="40" y="38" font-size="26" font-weight="bold" fill="#1A1A1A">JetsonPLC carrier board — top-level block diagram</text>
+<text x="40" y="60" font-size="14" fill="#555">Design spec Rev 0.3 · 28 Nov 2026 · 5 V / 10 A input · 2× GigE Vision + 2× USB3 Vision cameras · ESP32 real-time I/O</text>
+<rect x="690" y="300" width="420" height="560" rx="6" fill="#DDE7F3" stroke="#33475B" stroke-width="2.2"/>
+<text x="900.0" y="322" text-anchor="middle" class="bt" font-size="19">NVIDIA Jetson Orin Nano 8GB</text>
+<text x="900.0" y="340" text-anchor="middle" class="bs">(upgrade: Orin NX 16GB)</text>
+<text x="900.0" y="356" text-anchor="middle" class="bs">260-pin SO-DIMM · J1 TE 2309413-1</text>
+<text x="900.0" y="420" text-anchor="middle" font-size="14" fill="#203040">PCIE0 x4 → NVMe</text>
+<text x="900.0" y="454" text-anchor="middle" font-size="14" fill="#203040">PCIE2 x1 → I210 (LAN2)</text>
+<text x="900.0" y="488" text-anchor="middle" font-size="14" fill="#203040">On-module GbE PHY → LAN1</text>
+<text x="900.0" y="522" text-anchor="middle" font-size="14" fill="#203040">USB1 + USBSS0 → CAM1</text>
+<text x="900.0" y="556" text-anchor="middle" font-size="14" fill="#203040">USB0 + USBSS1 → CAM2 / recovery</text>
+<text x="900.0" y="590" text-anchor="middle" font-size="14" fill="#203040">USB2 → USB 2.0 hub</text>
+<text x="900.0" y="624" text-anchor="middle" font-size="14" fill="#203040">DP1 → HDMI</text>
+<text x="900.0" y="658" text-anchor="middle" font-size="14" fill="#203040">UART1 + GPIO → ESP32</text>
+<text x="900.0" y="692" text-anchor="middle" font-size="14" fill="#203040">UART2 → debug · GPIO → fan</text>
+<text x="900.0" y="726" text-anchor="middle" font-size="14" fill="#203040">POWER_EN · SYS_RESET* · SHUTDOWN_REQ*</text>
+<text x="900.0" y="760" text-anchor="middle" font-size="14" fill="#203040">VDD_IN 5 V (pins 251–260)</text>
+<rect x="40" y="90" width="250" height="56" rx="6" fill="#FDECEC" stroke="#C62828" stroke-width="1.6"/>
+<text x="165.0" y="112" text-anchor="middle" class="bt" font-size="15">5 V / 10 A DC input</text>
+<text x="165.0" y="130" text-anchor="middle" class="bs">J101 screw terminal 5.08 mm (16 A) · TVS</text>
+<rect x="40" y="170" width="250" height="56" rx="6" fill="#FDECEC" stroke="#C62828" stroke-width="1.6"/>
+<text x="165.0" y="192" text-anchor="middle" class="bt" font-size="15">Reverse-polarity ideal diode</text>
+<text x="165.0" y="210" text-anchor="middle" class="bs">LM74700 + CSD17573Q5B</text>
+<rect x="40" y="250" width="250" height="70" rx="6" fill="#FDECEC" stroke="#C62828" stroke-width="1.6"/>
+<text x="165.0" y="272" text-anchor="middle" class="bt" font-size="15">eFuse TPS259823</text>
+<text x="165.0" y="290" text-anchor="middle" class="bs">OVLO 7.6 V · ILIM ≈12 A</text>
+<text x="165.0" y="306" text-anchor="middle" class="bs">IMON → ESP32 ADC</text>
+<polyline points="165,146 165,170" fill="none" stroke="#C62828" stroke-width="2.4"/>
+<polygon points="165.0,170.0 170.0,159.0 160.0,159.0" fill="#C62828"/>
+<polyline points="165,226 165,250" fill="none" stroke="#C62828" stroke-width="2.4"/>
+<polygon points="165.0,250.0 170.0,239.0 160.0,239.0" fill="#C62828"/>
+<polyline points="165,320 165,336 330,336 330,560" fill="none" stroke="#C62828" stroke-width="2.4"/>
+<text x="338" y="356" font-size="12.5" font-weight="bold" fill="#C62828">VDD_5V_SYS</text>
+<polyline points="330,336 690,336" fill="none" stroke="#C62828" stroke-width="2.4"/>
+<polygon points="690.0,336.0 679.0,331.0 679.0,341.0" fill="#C62828"/>
+<text x="510" y="328" text-anchor="middle" class="ll" fill="#C62828">VDD_IN 5 V (≤5 A at 25 W)</text>
+<rect x="40" y="352" width="250" height="70" rx="6" fill="#FDECEC" stroke="#C62828" stroke-width="1.6"/>
+<text x="165.0" y="374" text-anchor="middle" class="bt" font-size="15">3.3 V buck TPS566231P (6 A)</text>
+<text x="165.0" y="392" text-anchor="middle" class="bs">→ VDD_3V3_SYS</text>
+<text x="165.0" y="408" text-anchor="middle" class="bs">EN = SYS_RESET*</text>
+<rect x="40" y="436" width="250" height="56" rx="6" fill="#FDECEC" stroke="#C62828" stroke-width="1.6"/>
+<text x="165.0" y="458" text-anchor="middle" class="bt" font-size="15">1.8 V LDO AP2127K</text>
+<text x="165.0" y="476" text-anchor="middle" class="bs">VDD_1V8 · module-side I/O</text>
+<rect x="40" y="506" width="250" height="56" rx="6" fill="#FDECEC" stroke="#C62828" stroke-width="1.6"/>
+<text x="165.0" y="528" text-anchor="middle" class="bt" font-size="15">3.3 V always-on LDO AP2112K</text>
+<text x="165.0" y="546" text-anchor="middle" class="bs">ESP32 · power logic · ISO1212</text>
+<polyline points="330,387 292,387" fill="none" stroke="#C62828" stroke-width="2.4"/>
+<polygon points="292.0,387.0 303.0,392.0 303.0,382.0" fill="#C62828"/>
+<polyline points="330,534 292,534" fill="none" stroke="#C62828" stroke-width="2.4"/>
+<polygon points="292.0,534.0 303.0,539.0 303.0,529.0" fill="#C62828"/>
+<polyline points="165,422 165,436" fill="none" stroke="#C62828" stroke-width="2.4"/>
+<polygon points="165.0,436.0 170.0,425.0 160.0,425.0" fill="#C62828"/>
+<rect x="40" y="590" width="250" height="74" rx="6" fill="#F2F2F2" stroke="#5D5D5D" stroke-width="1.6"/>
+<text x="165.0" y="612" text-anchor="middle" class="bt" font-size="15">Power-on logic</text>
+<text x="165.0" y="630" text-anchor="middle" class="bs">74LVC1G175 + 74LVC2G14</text>
+<text x="165.0" y="646" text-anchor="middle" class="bs">POWER / RESET / RECOVERY</text>
+<polyline points="290,627 690,627" fill="none" stroke="#5D5D5D" stroke-width="2.4"/>
+<polygon points="690.0,627.0 679.0,622.0 679.0,632.0" fill="#5D5D5D"/>
+<polygon points="290.0,627.0 301.0,632.0 301.0,622.0" fill="#5D5D5D"/>
+<text x="490" y="604" text-anchor="middle" class="ll" fill="#5D5D5D">POWER_EN · SYS_RESET*</text>
+<text x="490" y="619" text-anchor="middle" class="ll" fill="#5D5D5D">SHUTDOWN_REQ* · FORCE_RECOVERY*</text>
+<rect x="40" y="688" width="250" height="44" rx="6" fill="#F2F2F2" stroke="#5D5D5D" stroke-width="1.6"/>
+<text x="165.0" y="710" text-anchor="middle" class="bt" font-size="15">RTC battery (J102)</text>
+<polyline points="290,710 690,710" fill="none" stroke="#5D5D5D" stroke-width="2.4"/>
+<polygon points="690.0,710.0 679.0,705.0 679.0,715.0" fill="#5D5D5D"/>
+<text x="490" y="702" text-anchor="middle" class="ll" fill="#5D5D5D">PMIC_BBAT</text>
+<rect x="40" y="752" width="250" height="44" rx="6" fill="#F2F2F2" stroke="#5D5D5D" stroke-width="1.6"/>
+<text x="165.0" y="774" text-anchor="middle" class="bt" font-size="15">Fan header 5 V (J201)</text>
+<polyline points="690,774 292,774" fill="none" stroke="#5D5D5D" stroke-width="2.4"/>
+<polygon points="292.0,774.0 303.0,779.0 303.0,769.0" fill="#5D5D5D"/>
+<polygon points="690.0,774.0 679.0,769.0 679.0,779.0" fill="#5D5D5D"/>
+<text x="490" y="766" text-anchor="middle" class="ll" fill="#5D5D5D">GPIO14 PWM / GPIO08 TACH (level-shifted)</text>
+<rect x="40" y="816" width="250" height="44" rx="6" fill="#F2F2F2" stroke="#5D5D5D" stroke-width="1.6"/>
+<text x="165.0" y="838" text-anchor="middle" class="bt" font-size="14">Debug UART header 3.3 V (J202)</text>
+<polyline points="690,838 292,838" fill="none" stroke="#5D5D5D" stroke-width="2.4"/>
+<polygon points="292.0,838.0 303.0,843.0 303.0,833.0" fill="#5D5D5D"/>
+<polygon points="690.0,838.0 679.0,833.0 679.0,843.0" fill="#5D5D5D"/>
+<text x="490" y="830" text-anchor="middle" class="ll" fill="#5D5D5D">UART2 (SN74LVC1T45)</text>
+<rect x="560" y="100" width="230" height="74" rx="6" fill="#E8EEF8" stroke="#1F4E9A" stroke-width="1.6"/>
+<text x="675.0" y="122" text-anchor="middle" class="bt" font-size="15">M.2 Key M 2280 — NVMe</text>
+<text x="675.0" y="140" text-anchor="middle" class="bs">J501 Amphenol MDT420M01001</text>
+<polyline points="740,300 740,174" fill="none" stroke="#1F4E9A" stroke-width="2.4"/>
+<polygon points="740.0,174.0 735.0,185.0 745.0,185.0" fill="#1F4E9A"/>
+<polygon points="740.0,300.0 745.0,289.0 735.0,289.0" fill="#1F4E9A"/>
+<text x="748" y="236" text-anchor="start" class="ll" fill="#1F4E9A">PCIE0 x4 Gen3</text>
+<polyline points="610,300 610,174" fill="none" stroke="#5D5D5D" stroke-width="2.4"/>
+<polygon points="610.0,174.0 605.0,185.0 615.0,185.0" fill="#5D5D5D"/>
+<text x="602" y="268" text-anchor="end" class="ll" fill="#5D5D5D">SUSCLK 32 kHz</text>
+<rect x="880" y="100" width="230" height="74" rx="6" fill="#FFF3E0" stroke="#E07B00" stroke-width="1.6"/>
+<text x="995.0" y="122" text-anchor="middle" class="bt" font-size="15">Intel I210-AT (LAN2)</text>
+<text x="995.0" y="140" text-anchor="middle" class="bs">PCIe GbE MAC+PHY</text>
+<polyline points="995,300 995,174" fill="none" stroke="#1F4E9A" stroke-width="2.4"/>
+<polygon points="995.0,174.0 990.0,185.0 1000.0,185.0" fill="#1F4E9A"/>
+<polygon points="995.0,300.0 1000.0,289.0 990.0,289.0" fill="#1F4E9A"/>
+<text x="1003" y="236" text-anchor="start" class="ll" fill="#1F4E9A">PCIE2 x1</text>
+<rect x="1200" y="100" width="230" height="74" rx="6" fill="#FFF3E0" stroke="#E07B00" stroke-width="1.6"/>
+<text x="1315.0" y="122" text-anchor="middle" class="bt" font-size="15">RJ45 LAN2</text>
+<text x="1315.0" y="140" text-anchor="middle" class="bs">Pulse JK0654219NL MagJack</text>
+<polyline points="1110,137 1200,137" fill="none" stroke="#E07B00" stroke-width="2.4"/>
+<polygon points="1200.0,137.0 1189.0,132.0 1189.0,142.0" fill="#E07B00"/>
+<polygon points="1110.0,137.0 1121.0,142.0 1121.0,132.0" fill="#E07B00"/>
+<text x="1155" y="129" text-anchor="middle" class="ll" fill="#E07B00">MDI x4</text>
+<rect x="1340" y="230" width="230" height="56" rx="6" fill="#FFF3E0" stroke="#E07B00" stroke-width="1.6"/>
+<text x="1455.0" y="252" text-anchor="middle" class="bt" font-size="15">RJ45 LAN1</text>
+<text x="1455.0" y="270" text-anchor="middle" class="bs">Pulse JK0654219NL MagJack</text>
+<polyline points="1110,330 1230,330 1230,258 1340,258" fill="none" stroke="#E07B00" stroke-width="2.4"/>
+<polygon points="1340.0,258.0 1329.0,253.0 1329.0,263.0" fill="#E07B00"/>
+<polygon points="1110.0,330.0 1121.0,335.0 1121.0,325.0" fill="#E07B00"/>
+<text x="1240" y="316" text-anchor="start" class="ll" fill="#E07B00">GbE MDI x4 (on-module PHY)</text>
+<rect x="1340" y="330" width="230" height="60" rx="6" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1.6"/>
+<text x="1455.0" y="352" text-anchor="middle" class="bt" font-size="15">USB3 Type-A — CAM1</text>
+<text x="1455.0" y="370" text-anchor="middle" class="bs">VBUS 1.5 A switch · ESD</text>
+<polyline points="1110,375 1340,375" fill="none" stroke="#2E7D32" stroke-width="2.4"/>
+<polygon points="1340.0,375.0 1329.0,370.0 1329.0,380.0" fill="#2E7D32"/>
+<polygon points="1110.0,375.0 1121.0,380.0 1121.0,370.0" fill="#2E7D32"/>
+<text x="1225" y="367" text-anchor="middle" class="ll" fill="#2E7D32">USB1 + USBSS0 · 5 Gb/s direct</text>
+<rect x="1340" y="420" width="230" height="56" rx="6" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1.6"/>
+<text x="1455.0" y="442" text-anchor="middle" class="bt" font-size="15">FSUSB42 USB 2.0 mux</text>
+<text x="1455.0" y="460" text-anchor="middle" class="bs">VBUS-sensed select</text>
+<polyline points="1110,448 1340,448" fill="none" stroke="#2E7D32" stroke-width="2.4"/>
+<polygon points="1340.0,448.0 1329.0,443.0 1329.0,453.0" fill="#2E7D32"/>
+<polygon points="1110.0,448.0 1121.0,453.0 1121.0,443.0" fill="#2E7D32"/>
+<text x="1225" y="440" text-anchor="middle" class="ll" fill="#2E7D32">USB0 (USB 2.0)</text>
+<rect x="1610" y="420" width="170" height="56" rx="6" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1.6"/>
+<text x="1695.0" y="442" text-anchor="middle" class="bt" font-size="14">Micro-B</text>
+<text x="1695.0" y="460" text-anchor="middle" class="bs">RECOVERY / flashing</text>
+<polyline points="1570,448 1610,448" fill="none" stroke="#2E7D32" stroke-width="2.4"/>
+<polygon points="1610.0,448.0 1599.0,443.0 1599.0,453.0" fill="#2E7D32"/>
+<polygon points="1570.0,448.0 1581.0,453.0 1581.0,443.0" fill="#2E7D32"/>
+<rect x="1340" y="510" width="230" height="60" rx="6" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1.6"/>
+<text x="1455.0" y="532" text-anchor="middle" class="bt" font-size="15">USB3 Type-A — CAM2</text>
+<text x="1455.0" y="550" text-anchor="middle" class="bs">VBUS 1.5 A switch · ESD</text>
+<polyline points="1455,476 1455,510" fill="none" stroke="#2E7D32" stroke-width="2.4"/>
+<polygon points="1455.0,510.0 1460.0,499.0 1450.0,499.0" fill="#2E7D32"/>
+<polygon points="1455.0,476.0 1450.0,487.0 1460.0,487.0" fill="#2E7D32"/>
+<text x="1463" y="497" text-anchor="start" class="ll" fill="#2E7D32">USB0 D+/D−</text>
+<polyline points="1110,545 1340,545" fill="none" stroke="#2E7D32" stroke-width="2.4"/>
+<polygon points="1340.0,545.0 1329.0,540.0 1329.0,550.0" fill="#2E7D32"/>
+<polygon points="1110.0,545.0 1121.0,550.0 1121.0,540.0" fill="#2E7D32"/>
+<text x="1225" y="537" text-anchor="middle" class="ll" fill="#2E7D32">USBSS1 · 5 Gb/s direct</text>
+<rect x="1340" y="610" width="230" height="56" rx="6" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1.6"/>
+<text x="1455.0" y="632" text-anchor="middle" class="bt" font-size="15">USB2514B USB 2.0 hub</text>
+<text x="1455.0" y="650" text-anchor="middle" class="bs">DN3/DN4 disabled</text>
+<polyline points="1110,638 1340,638" fill="none" stroke="#2E7D32" stroke-width="2.4"/>
+<polygon points="1340.0,638.0 1329.0,633.0 1329.0,643.0" fill="#2E7D32"/>
+<polygon points="1110.0,638.0 1121.0,643.0 1121.0,633.0" fill="#2E7D32"/>
+<text x="1225" y="630" text-anchor="middle" class="ll" fill="#2E7D32">USB2 (USB 2.0)</text>
+<rect x="1610" y="600" width="170" height="76" rx="6" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1.6"/>
+<text x="1695.0" y="622" text-anchor="middle" class="bt" font-size="14">2× USB 2.0 Type-A</text>
+<text x="1695.0" y="640" text-anchor="middle" class="bs">keyboard / mouse</text>
+<text x="1695.0" y="656" text-anchor="middle" class="bs">WiFi-BT dongle</text>
+<polyline points="1570,638 1610,638" fill="none" stroke="#2E7D32" stroke-width="2.4"/>
+<polygon points="1610.0,638.0 1599.0,633.0 1599.0,643.0" fill="#2E7D32"/>
+<polygon points="1570.0,638.0 1581.0,643.0 1581.0,633.0" fill="#2E7D32"/>
+<text x="1340" y="710" font-size="12.5" fill="#555">USB3 cameras each get their own Orin root port (no hub).</text>
+<rect x="470" y="920" width="260" height="80" rx="6" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="1.6"/>
+<text x="600.0" y="942" text-anchor="middle" class="bt" font-size="15">HDMI Type-A</text>
+<text x="600.0" y="960" text-anchor="middle" class="bs">AC caps · PCA9306 DDC · HPD</text>
+<text x="600.0" y="976" text-anchor="middle" class="bs">5 V / 3.3 V switches</text>
+<polyline points="760,860 760,960 730,960" fill="none" stroke="#6A1B9A" stroke-width="2.4"/>
+<polygon points="730.0,960.0 741.0,965.0 741.0,955.0" fill="#6A1B9A"/>
+<text x="768" y="900" text-anchor="start" class="ll" fill="#6A1B9A">DP1 (TMDS · DDC · HPD)</text>
+<rect x="820" y="920" width="250" height="80" rx="6" fill="#F2F2F2" stroke="#5D5D5D" stroke-width="1.6"/>
+<text x="945.0" y="942" text-anchor="middle" class="bt" font-size="15">ESP32-WROOM-32E</text>
+<text x="945.0" y="960" text-anchor="middle" class="bs">real-time I/O · camera trigger</text>
+<text x="945.0" y="976" text-anchor="middle" class="bs">always-on 3.3 V</text>
+<polyline points="990,860 990,920" fill="none" stroke="#5D5D5D" stroke-width="2.4"/>
+<polygon points="990.0,920.0 995.0,909.0 985.0,909.0" fill="#5D5D5D"/>
+<polygon points="990.0,860.0 985.0,871.0 995.0,871.0" fill="#5D5D5D"/>
+<text x="998" y="884" text-anchor="start" class="ll" fill="#5D5D5D">UART1 + RTS/CTS</text>
+<text x="998" y="899" text-anchor="start" class="ll" fill="#5D5D5D">EN · BOOT · INT</text>
+<rect x="1150" y="880" width="630" height="190" rx="8" fill="#FFF8E1" stroke="#8D6E00" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text x="1165" y="902" font-size="14" font-weight="bold" fill="#8D6E00">Isolated 24 V field domain (FIELD_GND)</text>
+<rect x="1180" y="914" width="300" height="44" rx="6" fill="#FFF8E1" stroke="#8D6E00" stroke-width="1.6"/>
+<text x="1330.0" y="936" text-anchor="middle" class="bt" font-size="14">4× DI — 2× ISO1212 (Type 3)</text>
+<rect x="1180" y="966" width="300" height="44" rx="6" fill="#FFF8E1" stroke="#8D6E00" stroke-width="1.6"/>
+<text x="1330.0" y="988" text-anchor="middle" class="bt" font-size="14">4× DO 0.5 A — TLP291-4 + IRLML2060</text>
+<rect x="1180" y="1018" width="300" height="44" rx="6" fill="#FFF8E1" stroke="#8D6E00" stroke-width="1.6"/>
+<text x="1330.0" y="1040" text-anchor="middle" class="bt" font-size="13">2× camera trigger — opto open-collector</text>
+<polyline points="1070,960 1110,960 1110,936 1180,936" fill="none" stroke="#8D6E00" stroke-width="2.4"/>
+<polygon points="1180.0,936.0 1169.0,931.0 1169.0,941.0" fill="#8D6E00"/>
+<polyline points="1070,960 1110,960 1110,988 1180,988" fill="none" stroke="#8D6E00" stroke-width="2.4"/>
+<polygon points="1180.0,988.0 1169.0,983.0 1169.0,993.0" fill="#8D6E00"/>
+<polyline points="1070,960 1110,960 1110,1040 1180,1040" fill="none" stroke="#8D6E00" stroke-width="2.4"/>
+<polygon points="1180.0,1040.0 1169.0,1035.0 1169.0,1045.0" fill="#8D6E00"/>
+<rect x="1530" y="940" width="230" height="96" rx="6" fill="#FFF8E1" stroke="#8D6E00" stroke-width="1.6"/>
+<text x="1645.0" y="962" text-anchor="middle" class="bt" font-size="14">Field terminals</text>
+<text x="1645.0" y="980" text-anchor="middle" class="bs">J1001: 24 V in + DI1–4</text>
+<text x="1645.0" y="996" text-anchor="middle" class="bs">J1002: DO1–4 · TRIG1–2 · 24 V</text>
+<polyline points="1480,936 1530,936" fill="none" stroke="#8D6E00" stroke-width="2.4"/>
+<polygon points="1530.0,936.0 1519.0,931.0 1519.0,941.0" fill="#8D6E00"/>
+<polyline points="1480,988 1530,988" fill="none" stroke="#8D6E00" stroke-width="2.4"/>
+<polygon points="1530.0,988.0 1519.0,983.0 1519.0,993.0" fill="#8D6E00"/>
+<polyline points="1480,1040 1530,1020" fill="none" stroke="#8D6E00" stroke-width="2.4"/>
+<polygon points="1530.0,1020.0 1517.9,1019.4 1521.6,1028.7" fill="#8D6E00"/>
+<text x="40" y="920" font-size="14" font-weight="bold" fill="#1A1A1A">Legend</text>
+<line x1="40" y1="938" x2="74" y2="938" stroke="#C62828" stroke-width="3"/>
+<text x="84" y="942" font-size="13" fill="#333">Power</text>
+<line x1="40" y1="959" x2="74" y2="959" stroke="#1F4E9A" stroke-width="3"/>
+<text x="84" y="963" font-size="13" fill="#333">PCIe</text>
+<line x1="40" y1="980" x2="74" y2="980" stroke="#2E7D32" stroke-width="3"/>
+<text x="84" y="984" font-size="13" fill="#333">USB</text>
+<line x1="40" y1="1001" x2="74" y2="1001" stroke="#E07B00" stroke-width="3"/>
+<text x="84" y="1005" font-size="13" fill="#333">Ethernet</text>
+<line x1="40" y1="1022" x2="74" y2="1022" stroke="#6A1B9A" stroke-width="3"/>
+<text x="84" y="1026" font-size="13" fill="#333">Display</text>
+<line x1="40" y1="1043" x2="74" y2="1043" stroke="#5D5D5D" stroke-width="3"/>
+<text x="84" y="1047" font-size="13" fill="#333">Control / UART / GPIO</text>
+<line x1="40" y1="1064" x2="74" y2="1064" stroke="#8D6E00" stroke-width="3"/>
+<text x="84" y="1068" font-size="13" fill="#333">Isolated 24 V I/O</text>
+<text x="200" y="1086" font-size="12" fill="#777">Not fitted: M.2 Key E (WiFi/BT → USB dongle), CSI cameras, USBSS2, PCIE1, PCIE3, CAN, EEPROM, HDMI-CEC.</text>
+</svg>
